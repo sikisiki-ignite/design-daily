@@ -1,0 +1,135 @@
+[
+  {
+    "id": "2126561032734974158",
+    "source": "X",
+    "url": "https://x.com/eagledev_/status/2126561032734974158",
+    "author": "@eagledev_",
+    "category": "UI",
+    "name": "Vighnesh Bangar",
+    "avatar": "https://pbs.twimg.com/profile_images/2058470402356297728/p-LQKDZG_x96.jpg",
+    "title": "AI 에이전트가 일하는 CRM의 받은편지함 화면",
+    "summary": [
+      "'에이전트가 한 일'과 '내가 확인할 일'을 받은편지함 한 곳에 모은 구성 — 위는 확인 필요, 아래는 에이전트 완료 기록",
+      "에이전트 질문에 버튼 3개로 바로 답하고 오른쪽엔 에이전트별 상태 칩. 와이어프레임은 Claude로 여러 안을 뽑고 Figma에서 다듬었다고"
+    ],
+    "apply": "AI 결과 화면에 '확인 필요' 묶음과 버튼형 빠른 답을 두는 구조 참고",
+    "tags": [
+      "inbox",
+      "agentUX",
+      "CRM"
+    ],
+    "image": "https://pbs.twimg.com/media/HYMP-6fbAAAFv4b?format=jpg&name=medium",
+    "slack_ts": "1796033713.245429"
+  },
+  {
+    "id": "2126507154920047045",
+    "source": "X",
+    "url": "https://x.com/amos_gyamfi/status/2126507154920047045",
+    "author": "@amos_gyamfi",
+    "category": "UI",
+    "name": "Amos Gyamfi",
+    "avatar": "https://pbs.twimg.com/profile_images/1509041703436570626/KMPIb9mo_x96.jpg",
+    "title": "음성 에이전트가 말하면서 화면에 버튼·카드·지도를 띄우는 생성형 UI",
+    "summary": [
+      "대화 내용을 글자로만 흘려보내지 않고, 선택이 필요한 순간에 라디오 버튼·캘린더·지도 같은 컴포넌트로 바꿔 보여주는 방식",
+      "영상에서 통화 중 예약 확인 카드와 '같은 시간 잡기' 버튼이 뜬다. 에이전트는 JSON 명세만 보내고 앱 컴포넌트가 그린다"
+    ],
+    "apply": "음성·챗봇 흐름에서 '선택이 필요한 순간'을 UI 컴포넌트로 바꿀 지점 찾기",
+    "tags": [
+      "generativeUI",
+      "voice",
+      "SwiftUI"
+    ],
+    "image": "https://pbs.twimg.com/amplify_video_thumb/2126505050558107648/img/aUU1WFvBwK8qShhI.jpg",
+    "links": [
+      {
+        "title": "A2UI",
+        "url": "https://a2ui.org/",
+        "note": "에이전트 응답을 UI 컴포넌트로 렌더링하는 오픈 명세"
+      },
+      {
+        "title": "A2UI SwiftUI 패키지 (GitHub)",
+        "url": "https://github.com/a2ui-project/a2ui/tree/main/swift/swiftui"
+      }
+    ],
+    "slack_ts": "1796033715.462989"
+  },
+  {
+    "id": "2126410123187028461",
+    "source": "X",
+    "url": "https://x.com/nonzeroexitcode/status/2126410123187028461",
+    "author": "@nonzeroexitcode",
+    "category": "AI",
+    "name": "daniel petho",
+    "avatar": "https://pbs.twimg.com/profile_images/1870164510452969472/mRDj4TpP_x96.jpg",
+    "title": "모호한 프롬프트로 에이전트의 디자인 시스템 준수 점검하기",
+    "summary": [
+      "구체적 지시 없이 컴포넌트 변형 20~30개를 뽑게 해, 같은 나쁜 패턴이 반복되면 규칙·지침·variant를 고치고 다시 돌리는 점검 루프",
+      "영상은 메뉴 변형을 그리드로 펼친 화면 — 드롭다운·셀렉터·팝오버 선택을 에이전트에게 맡겼다. 지금은 눈으로 확인한다고"
+    ],
+    "apply": "디자인 시스템 업데이트 후 같은 모호한 프롬프트로 변형을 뽑아 전후 비교하기",
+    "tags": [
+      "designsystem",
+      "agent",
+      "QA"
+    ],
+    "image": "https://pbs.twimg.com/amplify_video_thumb/2126408115663073280/img/5xCqWyUB8kdnXBFD.jpg",
+    "slack_ts": "1796033717.772399"
+  },
+  {
+    "id": "2126366540736172349",
+    "source": "X",
+    "url": "https://x.com/maybepratikk/status/2126366540736172349",
+    "author": "@maybepratikk",
+    "category": "AI",
+    "name": "Pratik",
+    "avatar": "https://pbs.twimg.com/profile_images/2060702629630795776/TIAHiUHT_x96.jpg",
+    "title": "새 프로젝트마다 디자인 시스템을 몇 분 만에 세팅하는 개인 '랩'",
+    "summary": [
+      "기본 색만 고르면 토큰을 만들고 대비 검사를 통과할 때까지 조정 → 컴포넌트와 에이전트 규칙·체크리스트를 캔버스와 동기화하는 구조",
+      "새 프로젝트마다 짧은 질문지로 시각 방향을 먼저 정해, 같은 부품을 써도 도구마다 개성이 남게 했다는 점이 포인트"
+    ],
+    "apply": "AI로 화면을 만들기 전 '시각 방향 질문지' 5문항을 먼저 정해 두기",
+    "tags": [
+      "designsystem",
+      "tokens",
+      "agent"
+    ],
+    "image": "https://pbs.twimg.com/amplify_video_thumb/2126363671580594176/img/j1t3ZLhFl15VWoPY.jpg",
+    "slack_ts": "1796033719.968949"
+  },
+  {
+    "id": "2127050102154187004",
+    "source": "X",
+    "url": "https://x.com/trade21344/status/2127050102154187004",
+    "author": "@trade21344",
+    "category": "AI",
+    "name": "Jay",
+    "avatar": "https://pbs.twimg.com/profile_images/2127047267396005888/_UZTCY4p_x96.jpg",
+    "title": "바이브 코딩 결과가 못생길 때 — 공개된 국내 디자인 시스템 붙이기",
+    "summary": [
+      "AI에게 그냥 시키지 말고 코드로 공개된 디자인 시스템을 기준으로 주라는 팁. 국내 서비스 두 곳의 시스템을 예로 든다",
+      "둘 다 무료이고 상업적 사용도 가능하다고 소개 — 한국어 UI 기준의 컴포넌트·토큰을 바로 참고할 수 있다"
+    ],
+    "apply": "사이드 프로젝트·프로토타입에 국내 공개 디자인 시스템을 붙여 AI 결과물 비교해보기",
+    "tags": [
+      "designsystem",
+      "vibecoding",
+      "한국어"
+    ],
+    "image": "https://pbs.twimg.com/media/HYTMbNBbUAE6uDl?format=jpg&name=large",
+    "links": [
+      {
+        "title": "Montage (원티드)",
+        "url": "https://montage.wanted.co.kr/",
+        "note": "원티드 디자인 시스템"
+      },
+      {
+        "title": "SEED Design (당근)",
+        "url": "https://seed-design.io/",
+        "note": "당근 디자인 시스템"
+      }
+    ],
+    "slack_ts": "1796033722.270839"
+  }
+]
