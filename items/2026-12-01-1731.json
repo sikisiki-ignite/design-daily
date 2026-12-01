@@ -1,0 +1,126 @@
+[
+  {
+    "id": "2127570764849463676",
+    "source": "X",
+    "url": "https://x.com/aeng_kkang/status/2127570764849463676",
+    "author": "@aeng_kkang",
+    "category": "UI",
+    "name": "앵깡공장공장장",
+    "avatar": "https://pbs.twimg.com/profile_images/2119773877660475392/21Tn4pdK_x96.jpg",
+    "title": "한글로 검색되는 무료 UI 패턴 사전 460개 (UI Pattern Atlas)",
+    "summary": [
+      "이름을 몰라도 한글·생김새로 찾는 UI 용어 사전 — 바텀시트·드로어처럼 헷갈리는 것도 비교해 둠",
+      "항목마다 눌러보는 데모, 언제 쓰고 쓰지 말지, 대안, 접근성 체크가 붙어 있다. 컴포넌트 200·상황별 화면 113개, MIT"
+    ],
+    "apply": "팀 시안 리뷰·AI 프롬프트에서 컴포넌트 이름을 이 사전 기준으로 맞춰 쓰기",
+    "tags": [
+      "UIpattern",
+      "reference",
+      "한국어"
+    ],
+    "image": "https://pbs.twimg.com/media/HYamVKdbIAA-xw2?format=jpg&name=medium",
+    "links": [
+      {
+        "title": "UI Pattern Atlas",
+        "url": "https://ui-pattern-atlas.pages.dev/",
+        "note": "한글 UI 패턴 사전, 데모 포함"
+      },
+      {
+        "title": "GitHub 저장소",
+        "url": "https://github.com/ydj515/ui-pattern-atlas",
+        "note": "MIT, React 코드 복사 가능"
+      }
+    ],
+    "slack_ts": "1796117612.374429"
+  },
+  {
+    "id": "2127621679883104423",
+    "source": "X",
+    "url": "https://x.com/benblumenrose/status/2127621679883104423",
+    "author": "@benblumenrose",
+    "category": "UI",
+    "name": "Ben Blumenrose",
+    "avatar": "https://pbs.twimg.com/profile_images/2055383770707152896/rdryeOtE_x96.jpg",
+    "title": "지금 시대에 맞게 잘 만든 프로덕트 디자이너 포트폴리오 10개",
+    "summary": [
+      "공통점은 모션 더 많이, 작업 범위 넓게, 성격 드러내기 — 정적인 케이스 스터디 나열과 반대 방향",
+      "3D 월드를 걸으며 경력을 보는 사이트, 따라 움직이는 눈, 차트를 이미지 대신 HTML로 만든 디자이너 등 사이트마다 짧은 평과 개선점이 스레드에 달려 있다"
+    ],
+    "apply": "내 포트폴리오의 스크린샷 몇 장을 4~5초 짧은 애니메이션으로 바꿔보기",
+    "tags": [
+      "portfolio",
+      "reference",
+      "motion"
+    ],
+    "image": "https://pbs.twimg.com/media/HYbSvowbUAAMgTX?format=jpg&name=medium",
+    "links": [
+      {
+        "title": "Tom Johnson",
+        "url": "https://www.tomjohn.design/",
+        "note": "3D 월드에서 경력 탐색"
+      },
+      {
+        "title": "Pablo Stanley",
+        "url": "https://pablostanley.com/",
+        "note": "사이드 프로젝트 10여 개를 깔끔하게 정리"
+      }
+    ],
+    "slack_ts": "1796117614.677149"
+  },
+  {
+    "id": "2127126970995470772",
+    "source": "X",
+    "url": "https://x.com/DeRonin_/status/2127126970995470772",
+    "author": "@DeRonin_",
+    "category": "AI",
+    "name": "Ronin",
+    "avatar": "https://pbs.twimg.com/profile_images/2028941027814285313/AMp-U0y8_x96.jpg",
+    "title": "디자인 스킬 없이 AI 프론트엔드의 '기본 티' 빼기",
+    "summary": [
+      "취향은 '빌린다' — 부품은 흔한 컴포넌트 라이브러리에서, 겉모습은 웹 밖 레퍼런스 3개로 쓴 한 장짜리 스타일 파일로 다시 입힌다",
+      "스타일 파일엔 금지 목록(서체 하나·강조색 하나·카드 그리드 금지)을 두고, 스크린샷에서 '기본 페이지에도 있는 것 5개'를 고치는 반복이 핵심"
+    ],
+    "apply": "AI 시안 검토 때 '기본 템플릿에도 있는 요소 5개' 지우기",
+    "tags": [
+      "AIfrontend",
+      "styleguide",
+      "prompt"
+    ],
+    "image": "https://pbs.twimg.com/media/HYUSlRTXwAAYFOK?format=jpg&name=medium",
+    "links": [
+      {
+        "title": "Fonts In Use",
+        "url": "https://fontsinuse.com/",
+        "note": "레퍼런스용 — 실제 서체 사용 사례"
+      },
+      {
+        "title": "Are.na",
+        "url": "https://www.are.na/",
+        "note": "레퍼런스용 — 무드 수집"
+      }
+    ],
+    "slack_ts": "1796117616.969439"
+  },
+  {
+    "id": "th_DgXdwJcFP94",
+    "source": "Threads",
+    "url": "https://www.threads.com/@designer_hyoni/post/DgXdwJcFP94",
+    "author": "@designer_hyoni",
+    "category": "AI",
+    "name": "designer_hyoni",
+    "avatar": "https://raw.githubusercontent.com/sikisiki-ignite/design-daily/main/assets/avatars/designer_hyoni.jpg",
+    "title": "기초 디자인은 직접, 나머지는 AI에게 — 피그마 가이드 먼저",
+    "summary": [
+      "AI에게 처음부터 맡기면 1px·라운드·아이콘 수정에 시간이 더 든다는 경험에서 나온 순서 — 색·폰트·입력 상태·버튼을 먼저 직접 정한다",
+      "실제 기기 미러링으로 크기를 확인한 뒤 가이드를 넘기니 수정이 거의 없다고. 이미지에 직접 만든 컴포넌트·아이콘 세트"
+    ],
+    "apply": "AI 작업 전 '기기 실측으로 확인한 컴포넌트 시트' 한 장부터 만들기",
+    "tags": [
+      "figma",
+      "workflow",
+      "한국어"
+    ],
+    "image": "https://raw.githubusercontent.com/sikisiki-ignite/design-daily/main/assets/images/th_DgXdwJcFP94.jpg",
+    "slack_ts": "1796117619.555649"
+  }
+]
