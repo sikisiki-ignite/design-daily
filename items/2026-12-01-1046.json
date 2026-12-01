@@ -1,0 +1,118 @@
+[
+  {
+    "id": "th_DgW3yjFM9bU",
+    "source": "Threads",
+    "url": "https://www.threads.com/@prem_uiux/post/DgW3yjFM9bU",
+    "author": "@prem_uiux",
+    "category": "UI",
+    "name": "prem_uiux",
+    "avatar": "https://raw.githubusercontent.com/sikisiki-ignite/design-daily/main/assets/avatars/prem_uiux.jpg",
+    "title": "사원증처럼 매달린 카드로 만든 요금제 섹션",
+    "summary": [
+      "'AI 직원 채용'이라는 콘셉트를 요금제 카드에 그대로 옮겨, 플랜마다 목걸이 줄에 매달린 사원증 모양으로 보여준다",
+      "영상에서 카드가 줄에 매달려 살짝 흔들리고, 버튼 문구도 '구매'가 아니라 '채용하기'다. 아래에 공통 포함 기능을 한 줄로 따로 뺐다"
+    ],
+    "apply": "요금제 섹션의 카드 모양·버튼 문구를 제품 콘셉트에 맞춰 바꿔보기",
+    "tags": [
+      "pricing",
+      "landing",
+      "interaction"
+    ],
+    "image": "https://raw.githubusercontent.com/sikisiki-ignite/design-daily/main/assets/images/th_DgW3yjFM9bU.jpg",
+    "slack_ts": "1796104813.431429"
+  },
+  {
+    "id": "th_DgXb87tgRxf",
+    "source": "Threads",
+    "url": "https://www.threads.com/@jiyauxlab/post/DgXb87tgRxf",
+    "author": "@jiyauxlab",
+    "category": "UI",
+    "name": "jiyauxlab",
+    "avatar": "https://raw.githubusercontent.com/sikisiki-ignite/design-daily/main/assets/avatars/jiyauxlab.jpg",
+    "title": "필터·정렬 전환이 부드러운 미니멀 대시보드 목록",
+    "summary": [
+      "채널별 매출 목록 하나만 두고, 필터를 바꿀 때 행이 자연스럽게 재배치되는 전환에 집중한 인터랙션",
+      "작성자 답글: 데이터가 많을수록 전환 시간을 짧게 잡아야 반응이 느려 보이지 않는다"
+    ],
+    "apply": "목록 정렬·필터 변경 시 행 재배치 모션을 넣되, 항목 수에 따라 시간을 조절하기",
+    "tags": [
+      "dashboard",
+      "motion",
+      "list"
+    ],
+    "image": "https://raw.githubusercontent.com/sikisiki-ignite/design-daily/main/assets/images/th_DgXb87tgRxf.jpg",
+    "slack_ts": "1796104815.840499"
+  },
+  {
+    "id": "2127492911877226840",
+    "source": "X",
+    "url": "https://x.com/Riyvir/status/2127492911877226840",
+    "author": "@Riyvir",
+    "category": "AI",
+    "name": "River Marchand",
+    "avatar": "https://pbs.twimg.com/profile_images/2025350540717424641/6LbyvW7G_x96.jpg",
+    "title": "에이전트에게 규칙 대신 '잠긴 컴포넌트'를 주는 디자인 시스템 작업법",
+    "summary": [
+      "에이전트가 복사본을 또 복사하며 조금씩 어긋나는 문제를, 첫 초안 직후 전부 컴포넌트로 만들고 잠가서 막는 방식",
+      "색·투명도·그림자는 에이전트가 못 바꾸고, 새 모양이 필요하면 variant를 만들어야 한다. '규칙보다 제한이 잘 먹힌다'는 것이 핵심"
+    ],
+    "apply": "AI 시안은 첫 초안 후 바로 컴포넌트 페이지로 묶어 한 화면에서 검토하기",
+    "tags": [
+      "designsystem",
+      "agent",
+      "components"
+    ],
+    "image": "https://pbs.twimg.com/amplify_video_thumb/2127492874719932416/img/-h0EZ6xDnqB838aK.jpg",
+    "slack_ts": "1796104817.965329"
+  },
+  {
+    "id": "2127389497985749408",
+    "source": "X",
+    "url": "https://x.com/aydaoz/status/2127389497985749408",
+    "author": "@aydaoz",
+    "category": "AI",
+    "name": "Ayda Oz",
+    "avatar": "https://pbs.twimg.com/profile_images/2120753309682225152/Da9PQW-Y_x96.jpg",
+    "title": "프로덕트 디자이너 → 디자인 엔지니어, 핸드오프를 없앤 과정",
+    "summary": [
+      "'디자인을 그만둔 게 아니라 넘기기를 그만뒀다' — 코드 프로토타입 → HTML·CSS·토큰 익히기 → 내 작업 다시 만들기 순으로 옮겨간 전환기",
+      "마지막 간극은 Figma MCP + Claude Code가 메웠고, 납품물도 작동하는 프로토타입·컴포넌트로 바뀌었다"
+    ],
+    "apply": "다음 시안 하나를 코드 프로토타입으로 만들어 리뷰해보기",
+    "tags": [
+      "designengineer",
+      "career",
+      "figmaMCP"
+    ],
+    "image": "https://pbs.twimg.com/media/HYYBdbOWsAA31q8?format=jpg&name=medium",
+    "slack_ts": "1796104820.371059"
+  },
+  {
+    "id": "2127371871465476105",
+    "source": "X",
+    "url": "https://x.com/aeng_kkang/status/2127371871465476105",
+    "author": "@aeng_kkang",
+    "category": "AI",
+    "name": "앵깡공장공장장",
+    "avatar": "https://pbs.twimg.com/profile_images/2119773877660475392/21Tn4pdK_x96.jpg",
+    "title": "Claude Code에 기본 내장된 디자인 명령 5가지",
+    "summary": [
+      "따로 스킬을 설치하지 않아도 Claude Code에 디자인 명령이 들어 있다는 정리 — 목업(/design), 슬라이드, 화이트보드, 차트 가이드(/dataviz), 디자인 시스템 동기화",
+      "공식 문서에서 확인함. 계정·버전에 따라 일부 명령은 안 보일 수 있다"
+    ],
+    "apply": "Claude Code에서 /design으로 화면 흐름 초안부터 뽑아보기",
+    "tags": [
+      "claudecode",
+      "commands",
+      "한국어"
+    ],
+    "links": [
+      {
+        "title": "Claude Code 명령어 문서",
+        "url": "https://code.claude.com/docs/en/commands",
+        "note": "/design·/slides·/dataviz 등 설명"
+      }
+    ],
+    "slack_ts": "1796104822.659209"
+  }
+]
