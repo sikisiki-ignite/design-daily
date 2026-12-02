@@ -1,0 +1,112 @@
+[
+  {
+    "id": "th_DgahCWFk7ev",
+    "source": "Threads",
+    "url": "https://www.threads.com/@rznhsmlvzd/post/DgahCWFk7ev",
+    "author": "@rznhsmlvzd",
+    "category": "UI",
+    "name": "rznhsmlvzd",
+    "avatar": "https://raw.githubusercontent.com/sikisiki-ignite/design-daily/main/assets/avatars/rznhsmlvzd.jpg",
+    "title": "현직 병원 근무자가 본 '예쁜 병원 대시보드'의 문제",
+    "summary": [
+      "인기 병원 관리 대시보드 시안에 현장 근무자가 '보여주기용 UI'라고 지적한 글 — 사용 맥락 검증 없는 대시보드 시안의 한계",
+      "인용된 시안은 그라데이션 배경·큰 숫자·장식 차트 위주라, 현장에서 필요한 '빨리 읽히는 정보'와 거리가 있다는 지적"
+    ],
+    "apply": "업무용 대시보드 시안은 실제 사용자에게 '첫 5초에 뭘 찾는지' 먼저 물어보기",
+    "tags": [
+      "dashboard",
+      "UXcritique",
+      "healthcare"
+    ],
+    "image": "https://raw.githubusercontent.com/sikisiki-ignite/design-daily/main/assets/images/th_DgahCWFk7ev.jpg",
+    "slack_ts": "1796178384.454199"
+  },
+  {
+    "id": "2127625569324175758",
+    "source": "X",
+    "url": "https://x.com/nizamdesign/status/2127625569324175758",
+    "author": "@nizamdesign",
+    "category": "UI",
+    "name": "Nizam",
+    "avatar": "https://pbs.twimg.com/profile_images/2089967754157948928/EJEWdA4O_x96.jpg",
+    "title": "방문 요양 운영 플랫폼의 실시간 방문 관제 화면",
+    "summary": [
+      "'지금 늦어지는 방문'을 맨 위에 올리고, 지도·대체 인력 추천·연락 버튼을 한 화면에 모아 바로 조치하게 만든 운영 화면",
+      "목록은 위험 → 사유 필요 → 이동 중 → 진행 중 순으로 묶였고, 대체 인력 카드엔 거리·도착 시각·고객과의 이력이 체크 표시로 붙는다"
+    ],
+    "apply": "관제·운영 화면은 상태를 '조치가 급한 순서'로 묶고 추천 행동 카드를 옆에 두기",
+    "tags": [
+      "dashboard",
+      "operations",
+      "casestudy"
+    ],
+    "image": "https://pbs.twimg.com/media/HYbYKFwaUAACKX2?format=jpg&name=medium",
+    "slack_ts": "1796178386.760629"
+  },
+  {
+    "id": "2127817553733157168",
+    "source": "X",
+    "url": "https://x.com/putrikarunian/status/2127817553733157168",
+    "author": "@putrikarunian",
+    "category": "AI",
+    "name": "Putri Karunia",
+    "avatar": "https://pbs.twimg.com/profile_images/1548136639343407105/6V1yijO6_x96.jpg",
+    "title": "디자인 시스템만으론 부족 — 에이전트에게 '디자인 과정' 주기",
+    "summary": [
+      "컴포넌트와 규칙 문서를 줘도 에이전트는 티켓만 처리했다 — 그래서 '왜 필요한지 묻기 → 실제 화면 보기' 같은 디자인 과정을 읽게 했다",
+      "같은 티켓에서 원래 에이전트는 라벨을 두 번 반복해 붙였고, 과정을 읽은 에이전트는 문제를 다시 정의해 칩 하나로 정리했다"
+    ],
+    "apply": "AI용 규칙 문서에 '작업 전 물어볼 질문 3개'를 디자인 과정으로 추가하기",
+    "tags": [
+      "designprocess",
+      "agent",
+      "designsystem"
+    ],
+    "image": "https://pbs.twimg.com/amplify_video_thumb/2127817528349237248/img/tGd8YGD41EHxzwwI.jpg",
+    "slack_ts": "1796178389.065949"
+  },
+  {
+    "id": "2127809970938741061",
+    "source": "X",
+    "url": "https://x.com/0xCharlota/status/2127809970938741061",
+    "author": "@0xCharlota",
+    "category": "AI",
+    "name": "charlota",
+    "avatar": "https://pbs.twimg.com/profile_images/1937128252503425024/wl7QPaIY_x96.jpg",
+    "title": "화려한 데모 말고 — 디자이너가 AI에 맡긴 '지루한 일'",
+    "summary": [
+      "원샷 웹사이트 같은 시연 대신 실제로 시간을 아껴준 반복 작업 목록 — 인쇄물 규격 변환, 지역별 패키지, 반응형 변환, 타입 스케일 점검 등",
+      "Figma·Illustrator·Blender 등을 MCP로 연결해 처리했고, 3D 패키지 렌더·부스 워크스루까지 범위가 넓다"
+    ],
+    "apply": "반복 작업 중 '규격 맞추기·교체' 성격의 일 하나를 AI에 맡겨보기",
+    "tags": [
+      "MCP",
+      "workflow",
+      "production"
+    ],
+    "image": "https://pbs.twimg.com/amplify_video_thumb/2127806636764876800/img/rwFqmIoBY7XH6Ryv.jpg",
+    "slack_ts": "1796178391.206149"
+  },
+  {
+    "id": "th_DgY8dAXku5S",
+    "source": "Threads",
+    "url": "https://www.threads.com/@kez_works/post/DgY8dAXku5S",
+    "author": "@kez_works",
+    "category": "AI",
+    "name": "kez_works",
+    "avatar": "https://raw.githubusercontent.com/sikisiki-ignite/design-daily/main/assets/avatars/kez_works.jpg",
+    "title": "실제 수치가 반영된 3D 패키지 목업을 웹앱으로 하루 만에",
+    "summary": [
+      "예쁜 목업 이미지를 뽑는 대신, 실제 치수·디자인이 들어간 3D 목업으로 클라이언트·인쇄소와 오차를 줄이자는 제안",
+      "화면에 치수 화살표와 구성 요소 토글, 재질 슬라이더가 붙은 웹앱이 보인다. 블렌더 단축키를 몰라도 사진과 수치만 주면 AI가 형태를 만든다고"
+    ],
+    "apply": "패키지·굿즈 작업에 수치 기반 3D 목업을 공유 자료로 만들어보기",
+    "tags": [
+      "3Dmockup",
+      "packaging",
+      "한국어"
+    ],
+    "image": "https://raw.githubusercontent.com/sikisiki-ignite/design-daily/main/assets/images/th_DgY8dAXku5S.jpg",
+    "slack_ts": "1796178393.220439"
+  }
+]
