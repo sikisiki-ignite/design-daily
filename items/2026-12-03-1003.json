@@ -1,0 +1,129 @@
+[
+  {
+    "id": "2128118786746425816",
+    "source": "X",
+    "url": "https://x.com/eagledev_/status/2128118786746425816",
+    "author": "@eagledev_",
+    "category": "UI",
+    "name": "Vighnesh Bangar",
+    "avatar": "https://pbs.twimg.com/profile_images/2058470402356297728/p-LQKDZG_x96.jpg",
+    "title": "잠든 에이전트를 깨우는 온보딩 애니메이션",
+    "summary": [
+      "연동 단계를 '에이전트 깨우기'로 바꿔 표현한 온보딩 — 궤도 위에 잠든(z) 에이전트들이 떠 있고, 계정을 연결하면 깨어나는 구성",
+      "작성자 답글: 카드에서 고른 선택에 에이전트들이 반응하도록 했고, 낯선 방식이지만 무슨 일이 일어나는지 쉽게 이해되게 만드는 데 집중했다고"
+    ],
+    "apply": "권한 연동·설정 같은 지루한 온보딩 단계에 제품 콘셉트를 입힌 은유 하나 넣어보기",
+    "tags": [
+      "onboarding",
+      "motion",
+      "agentUX"
+    ],
+    "image": "https://pbs.twimg.com/amplify_video_thumb/2128117691282243584/img/nnZwCsH0E3DI9qxB.jpg",
+    "slack_ts": "1796264928.435439"
+  },
+  {
+    "id": "2127821349674713279",
+    "source": "X",
+    "url": "https://x.com/jaydwivedi_/status/2127821349674713279",
+    "author": "@jaydwivedi_",
+    "category": "UI",
+    "name": "Jay Dwivedi",
+    "avatar": "https://pbs.twimg.com/profile_images/1995002083070939137/7DyJsRIs_x96.jpg",
+    "title": "앱 프로젝트마다 한 화면씩 모은 모바일 UI 8장",
+    "summary": [
+      "레벨 지도·결제 완료·점수 게이지·걸음 수 소셜 등 성격이 다른 앱 화면을 한 장씩 모아 비교해 볼 수 있는 묶음",
+      "공통적으로 한 화면에 큰 숫자나 일러스트 하나를 주인공으로 두고, 하단에 버튼 하나만 강하게 둔 구성이 많다"
+    ],
+    "apply": "완료·결과 화면에 '큰 숫자 하나 + 버튼 하나' 구성을 적용해보기",
+    "tags": [
+      "mobile",
+      "UI",
+      "reference"
+    ],
+    "image": "https://pbs.twimg.com/media/HYeKOHZWoAAQ0xY?format=jpg&name=medium",
+    "slack_ts": "1796264930.508789"
+  },
+  {
+    "id": "2128081018980540747",
+    "source": "X",
+    "url": "https://x.com/matsugfx/status/2128081018980540747",
+    "author": "@matsugfx",
+    "category": "AI",
+    "name": "Matt Wierzbicki",
+    "avatar": "https://pbs.twimg.com/profile_images/2033953412144828416/yHG6kK_a_x96.jpg",
+    "title": "UI 디자이너를 위한 Claude 작업 가이드 (긴 글)",
+    "summary": [
+      "'클릭은 에이전트에게, 어떤 결과가 좋은지 판단은 디자이너가' — 무료 강의, 클라이언트별 프로젝트 설정, 브리프처럼 쓰는 프롬프트, 스킬·Figma 연결 순으로 정리",
+      "'피트니스 앱 랜딩' 한 줄 프롬프트와 대상·톤·금지사항을 넣은 브리프의 결과 차이를 예시로 보여준다"
+    ],
+    "apply": "다음 AI 작업 요청을 '첫날 온 프리랜서용 브리프' 형식으로 써보기",
+    "tags": [
+      "claude",
+      "brief",
+      "workflow"
+    ],
+    "image": "https://pbs.twimg.com/media/HYhxlagW8AAfFtW?format=jpg&name=medium",
+    "slack_ts": "1796264932.847709"
+  },
+  {
+    "id": "2128144151061639516",
+    "source": "X",
+    "url": "https://x.com/MengTo/status/2128144151061639516",
+    "author": "@MengTo",
+    "category": "AI",
+    "name": "Meng To",
+    "avatar": "https://pbs.twimg.com/profile_images/1098613826709348353/_9_0Nd2X_x96.png",
+    "title": "이미지 생성 → 코드로 '기본 티' 없는 랜딩 페이지 만들기",
+    "summary": [
+      "이미지 모델로 히어로 시안 3개와 전경·중경·배경 투명 PNG 레이어를 먼저 만들고, 이를 코드로 옮겨 겹겹이 움직이게 하는 방식",
+      "프롬프트 규칙이 구체적이다 — 최소 11px, 남용되는 서체 피하기, 섹션 간격 넓게, 히어로·푸터에 큰 제목, 단어 단위 등장"
+    ],
+    "apply": "랜딩 히어로를 레이어 분리된 일러스트로 구성해 스크롤 시 깊이감 주기",
+    "tags": [
+      "landing",
+      "imagetocode",
+      "skills"
+    ],
+    "image": "https://pbs.twimg.com/ext_tw_video_thumb/2128143980387086336/pu/img/49KghuFh_lu2pXDf.jpg",
+    "links": [
+      {
+        "title": "Neoclassical UI 스킬",
+        "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/design-neoclassical-pages/SKILL.md"
+      },
+      {
+        "title": "Ink on hover 스킬",
+        "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/reveal-ink-on-hover/SKILL.md"
+      }
+    ],
+    "slack_ts": "1796264934.775589"
+  },
+  {
+    "id": "th_DgcBlEuDZg1",
+    "source": "Threads",
+    "url": "https://www.threads.com/@qicelka/post/DgcBlEuDZg1",
+    "author": "@qicelka",
+    "category": "AI",
+    "name": "qicelka",
+    "avatar": "https://raw.githubusercontent.com/sikisiki-ignite/design-daily/main/assets/avatars/qicelka.jpg",
+    "title": "Figma MCP 사용 한도를 피해 가는 Desktop Bridge 플러그인",
+    "summary": [
+      "작성자는 공식 Figma MCP 한도에 막힐 때의 우회법으로 소개 — 데스크톱 플러그인으로 Figma를 직접 연결해 디자인 시스템 추출·생성·디버깅을 AI에 맡긴다",
+      "작성자는 Codex와 함께 쓰고, UI 스킬을 붙이면 결과가 더 낫다고 추천"
+    ],
+    "apply": "Figma MCP 호출 한도가 자주 걸린다면 데스크톱 브리지 방식으로 비교 테스트",
+    "tags": [
+      "figmaMCP",
+      "plugin",
+      "designsystem"
+    ],
+    "image": "https://raw.githubusercontent.com/sikisiki-ignite/design-daily/main/assets/images/th_DgcBlEuDZg1.jpg",
+    "links": [
+      {
+        "title": "figma-console-mcp (GitHub)",
+        "url": "https://github.com/southleft/figma-console-mcp",
+        "note": "Figma Desktop Bridge 플러그인 포함"
+      }
+    ],
+    "slack_ts": "1796264937.316549"
+  }
+]
