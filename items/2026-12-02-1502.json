@@ -1,0 +1,82 @@
+[
+  {
+    "id": "2127644622360924297",
+    "source": "X",
+    "url": "https://x.com/augustasdesign/status/2127644622360924297",
+    "author": "@augustasdesign",
+    "category": "UI",
+    "name": "Augustas",
+    "avatar": "https://pbs.twimg.com/profile_images/2119388687918100480/kPjZldBq_x96.jpg",
+    "title": "사이드바 하단에 AI 에이전트 진행 상태를 둔 채용 대시보드",
+    "summary": [
+      "일반 대시보드 구성에 'AI 에이전트가 지금 뭘 기다리는지'를 사이드바 하단 작은 카드로 얹은 방식 — 본 화면을 가리지 않고 상태만 보이게",
+      "카드엔 '3명 확인 대기' 문구와 단계 진행 막대가 있고, 표에는 면접관 아바타를 겹쳐 패널 구성을 한눈에 보여준다"
+    ],
+    "apply": "AI 백그라운드 작업 상태를 사이드바 고정 카드로 보여주는 패턴 참고",
+    "tags": [
+      "dashboard",
+      "agentUX",
+      "sidebar"
+    ],
+    "image": "https://pbs.twimg.com/media/HYbpgiyXEAAR-ZS?format=jpg&name=large",
+    "slack_ts": "1796259832.650169"
+  },
+  {
+    "id": "2127791291417391338",
+    "source": "X",
+    "url": "https://x.com/j_smith/status/2127791291417391338",
+    "author": "@j_smith",
+    "category": "AI",
+    "name": "Jeff Smith",
+    "avatar": "https://pbs.twimg.com/profile_images/1736144863421157376/X157O10S_x96.jpg",
+    "title": "AI 디자인이 다 비슷한 이유 — '채점하는 AI'의 취향",
+    "summary": [
+      "모델이 학습 중 다른 AI에게 채점받으며 그 채점자가 좋아하는 쪽으로 몰린다는 설명 — 결과물이 한 '봉우리(Slop Mountain)'에 쌓이는 구조",
+      "가능한 디자인을 지도로 펼쳐 사전학습·강화학습·최고의 인간 작업이 어디 놓이는지 그림으로 보여준다"
+    ],
+    "apply": "AI 시안이 평범할 때 '평균에서 벗어난 레퍼런스'를 직접 골라 기준으로 주기",
+    "tags": [
+      "AIdesign",
+      "modecollapse",
+      "reading"
+    ],
+    "image": "https://pbs.twimg.com/amplify_video_thumb/2127791207908556800/img/PyOOaS3aCEIOLtGG.jpg",
+    "links": [
+      {
+        "title": "Slop Mountain (Fieldwork)",
+        "url": "https://fieldwork.software/writing/slop-mountain",
+        "note": "전문"
+      }
+    ],
+    "slack_ts": "1796259834.977559"
+  },
+  {
+    "id": "2127928093465825493",
+    "source": "X",
+    "url": "https://x.com/ivanxsi/status/2127928093465825493",
+    "author": "@ivanxsi",
+    "category": "AI",
+    "name": "Ivan",
+    "avatar": "https://pbs.twimg.com/profile_images/2016317569490178048/bG6HVwLG_x96.jpg",
+    "title": "Apple HIG 기준으로 화면을 리뷰하는 스킬",
+    "summary": [
+      "만들어 주는 스킬이 아니라 '검토해 주는' 스킬 — 화면마다 HIG 기준으로 무엇이 어긋났고 어떻게 고칠지 짚어준다",
+      "iOS 외에 Flutter·Electron·React Native 화면에도 쓴다. 작성자 답글: 이걸로 다 해결되진 않지만 한 번 거르는 용도로 좋다"
+    ],
+    "apply": "AI가 만든 화면을 넘기기 전 HIG 리뷰를 한 번 돌려 1차 점검하기",
+    "tags": [
+      "HIG",
+      "designreview",
+      "한국어"
+    ],
+    "image": "https://pbs.twimg.com/media/HYfrIdza8AAU-yz?format=jpg&name=medium",
+    "links": [
+      {
+        "title": "apple-design-skill (GitHub)",
+        "url": "https://github.com/dickwu/apple-design-skill",
+        "note": "설치: npx skills add dickwu/apple-design-skill"
+      }
+    ],
+    "slack_ts": "1796259837.829149"
+  }
+]
