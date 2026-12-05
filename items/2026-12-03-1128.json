@@ -1,0 +1,31 @@
+[
+  {
+    "id": "2128264453074620829",
+    "source": "X",
+    "url": "https://x.com/minheo93698092/status/2128264453074620829",
+    "author": "@minheo93698092",
+    "category": "AI",
+    "name": "min heo",
+    "avatar": "https://pbs.twimg.com/profile_images/1989534431825334274/yi3X57AR_x96.jpg",
+    "title": "디자인 벤치마크 1위 익명 모델 'Gestalt' 정체 공개",
+    "summary": [
+      "11/27 소개한 디자인 벤치마크에서 사람 디자이너보다 높은 점수를 받은 익명 모델 — 디자인 모델이 방향을 잡고 코딩 모델들이 구현하는 분업 구조",
+      "당시 익명이라 독립 검증이 제한적이었다는 커뮤니티 노트도 함께 짚는다. 댓글 요청으로 실시간 생성 중"
+    ],
+    "apply": "생중계 결과물의 레이아웃 선택을 레퍼런스로 살펴보기",
+    "tags": [
+      "AIdesign",
+      "benchmark",
+      "한국어"
+    ],
+    "image": "https://pbs.twimg.com/media/HYkbcZ2a0AAgx5f?format=jpg&name=medium",
+    "links": [
+      {
+        "title": "gestalt.stream",
+        "url": "https://gestalt.stream/",
+        "note": "실시간 생성 결과"
+      }
+    ],
+    "slack_ts": "1796446208.124329"
+  }
+]
