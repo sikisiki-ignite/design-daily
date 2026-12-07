@@ -1,0 +1,118 @@
+[
+  {
+    "id": "2128529248990154977",
+    "source": "X",
+    "url": "https://x.com/burkeholland/status/2128529248990154977",
+    "author": "@burkeholland",
+    "category": "UI",
+    "name": "Burke Holland",
+    "avatar": "https://pbs.twimg.com/profile_images/1876393154099740672/7iLAPmhD_x96.jpg",
+    "title": "'바이브 디자인'의 티 — 쓸데없이 바쁜 화면 덜어내기",
+    "summary": [
+      "AI 화면의 흔한 문제는 '바쁘기 위한 바쁨' — 앱의 본질(quintessence)에 집중하라고 지시해 덜어낸 전후 비교",
+      "전: 태그라인·설정 마법사·장식 그림·사이드바. 후: 기기 이름과 3단계 안내만 남은 한 화면. 그래도 의미 없는 'Ready' 표시는 넣더라는 답글"
+    ],
+    "apply": "AI 시안에서 '없으면 곤란한가?'로 요소를 하나씩 지워보기",
+    "tags": [
+      "simplicity",
+      "firstrun",
+      "AIUI"
+    ],
+    "image": "https://pbs.twimg.com/media/HYoNqJgXkAAstXW?format=jpg&name=medium",
+    "slack_ts": "1796609649.464799"
+  },
+  {
+    "id": "2128447657022816400",
+    "source": "X",
+    "url": "https://x.com/heysatya_/status/2128447657022816400",
+    "author": "@heysatya_",
+    "category": "UI",
+    "name": "Satya",
+    "avatar": "https://pbs.twimg.com/profile_images/2007759194129387520/1fsDbbiR_x96.jpg",
+    "title": "배지가 옆으로 넘어가는 목표·연속 기록 온보딩",
+    "summary": [
+      "온보딩 첫 화면에서 기능 설명 대신 받을 수 있는 배지를 캐러셀로 보여줘, 시작 동기를 먼저 주는 구성",
+      "가운데 배지만 크고 선명하게, 양옆은 흐리게 잘라 '더 있다'는 걸 보여준다. 하단은 짧은 문구 두 줄과 버튼 하나"
+    ],
+    "apply": "보상·레벨 시스템이 있는 서비스는 온보딩에 보상 미리보기 화면을 넣어보기",
+    "tags": [
+      "onboarding",
+      "gamification",
+      "mobile"
+    ],
+    "image": "https://pbs.twimg.com/amplify_video_thumb/2128447410339020801/img/WSMf2MTK4uus8F88.jpg",
+    "slack_ts": "1796609651.787229"
+  },
+  {
+    "id": "2128589921174880313",
+    "source": "X",
+    "url": "https://x.com/jenicehartono/status/2128589921174880313",
+    "author": "@jenicehartono",
+    "category": "AI",
+    "name": "jenice ˖ ⊹ ࣪ ˖",
+    "avatar": "https://pbs.twimg.com/profile_images/2074351737427881984/D30lYrtx_x96.jpg",
+    "title": "프로토타입 대신 'UI 랩' — 코드로 변형을 갈아끼우며 탐색 (긴 글)",
+    "summary": [
+      "완성 프로토타입 하나 대신 레이아웃·상태·콘텐츠를 토글로 바꿔 보는 작은 실험장(UI 랩)을 코드로 만드는 방식",
+      "AI에게 바로 시키지 않고 무엇을 검증할지 계획부터 함께 세운다. 사이드바, 확장 프로그램 20여 가지 상태, 급여 차트 비교에 적용"
+    ],
+    "apply": "'검증할 질문 3개'를 정하고 토글로 비교하는 랩 만들어보기",
+    "tags": [
+      "prototype",
+      "UIlab",
+      "workflow"
+    ],
+    "image": "https://pbs.twimg.com/amplify_video_thumb/2128584498787000320/img/iK1ADuxgviEsQYfM.jpg",
+    "slack_ts": "1796609655.111819"
+  },
+  {
+    "id": "2128446875456168241",
+    "source": "X",
+    "url": "https://x.com/aeng_kkang/status/2128446875456168241",
+    "author": "@aeng_kkang",
+    "category": "AI",
+    "name": "앵깡공장공장장",
+    "avatar": "https://pbs.twimg.com/profile_images/2119773877660475392/21Tn4pdK_x96.jpg",
+    "title": "사이트 URL로 디자인 시스템을 Claude 스킬로 추출 (SkillUI)",
+    "summary": [
+      "사이트를 분석해 색·폰트·간격·컴포넌트 구조를 CLAUDE.md·SKILL.md 규칙 파일로 묶는 도구 — AI 없이 정적 분석",
+      "고급 모드는 스크롤 스크린샷, 호버 상태, 키프레임 애니메이션까지 뽑는다. 로그인·봇 차단이 있는 페이지는 안 된다고"
+    ],
+    "apply": "레퍼런스 사이트의 규칙을 추출해 우리 시안과 간격·서체 체계를 비교해보기",
+    "tags": [
+      "designsystem",
+      "skill",
+      "한국어"
+    ],
+    "links": [
+      {
+        "title": "SkillUI (GitHub)",
+        "url": "https://github.com/amaancoderx/npxskillui",
+        "note": "MIT, npx skillui --url <주소>"
+      }
+    ],
+    "slack_ts": "1796609656.993479"
+  },
+  {
+    "id": "th_DghTB3WETLy",
+    "source": "Threads",
+    "url": "https://www.threads.com/@gamma._.design/post/DghTB3WETLy",
+    "author": "@gamma._.design",
+    "category": "AI",
+    "name": "gamma._.design",
+    "avatar": "https://raw.githubusercontent.com/sikisiki-ignite/design-daily/main/assets/avatars/gamma._.design.jpg",
+    "title": "Figma MCP로 배너 리사이즈 — Claude와 GPT 결과 비교",
+    "summary": [
+      "원본 배너 하나로 여러 규격 리사이즈를 시켜 비교 — 초안은 빠르지만 맞추려면 손이 간다는 결론",
+      "Claude는 인물을 작게 두고 그라데이션으로 위계를 나누고, GPT는 인물이 크지만 작은 배너에서 글자 위계가 무너진다. 질감·색 블록의 의도는 둘 다 놓쳤다"
+    ],
+    "apply": "배너 리사이즈는 AI 초안 → 질감·글자 위계만 사람이 다듬기",
+    "tags": [
+      "figmaMCP",
+      "banner",
+      "comparison"
+    ],
+    "image": "https://raw.githubusercontent.com/sikisiki-ignite/design-daily/main/assets/images/th_DghTB3WETLy.jpg",
+    "slack_ts": "1796609659.390379"
+  }
+]
