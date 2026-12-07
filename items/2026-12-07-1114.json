@@ -1,0 +1,90 @@
+[
+  {
+    "id": "th_DgbVj8kCTCp",
+    "source": "Threads",
+    "url": "https://www.threads.com/@xxtmatthew/post/DgbVj8kCTCp",
+    "author": "@xxtmatthew",
+    "category": "UI",
+    "name": "xxtmatthew",
+    "avatar": "https://raw.githubusercontent.com/sikisiki-ignite/design-daily/main/assets/avatars/xxtmatthew.jpg",
+    "title": "한 화면에 다 넣어도 복잡해 보이지 않는 게임 대시보드 콘셉트",
+    "summary": [
+      "대표 게임 배너 · 새 게임 카드 · 이어서 다운로드 · 플레이 통계 · 친구 목록을 한 화면에 넣되, 영역마다 크기 위계로 정리한 시안",
+      "어두운 와인 톤 하나로 통일하고, 친구 목록은 오른쪽 끝 세로 아바타 줄로 좁게 빼서 본문 공간을 확보했다"
+    ],
+    "apply": "정보가 많은 홈 화면은 '보조 정보는 가장자리 얇은 줄로' 빼는 배치 시도",
+    "tags": [
+      "dashboard",
+      "gamingUI",
+      "layout"
+    ],
+    "image": "https://raw.githubusercontent.com/sikisiki-ignite/design-daily/main/assets/images/th_DgbVj8kCTCp.jpg",
+    "slack_ts": "1796618293.102019"
+  },
+  {
+    "id": "2129562716805423295",
+    "source": "X",
+    "url": "https://x.com/oiharshit/status/2129562716805423295",
+    "author": "@oiharshit",
+    "category": "UI",
+    "name": "Harshit",
+    "avatar": "https://pbs.twimg.com/profile_images/2124777256946212864/44x-8UvG_x96.jpg",
+    "title": "AI가 만든 앱 모션의 '티'를 없애는 법 (긴 글)",
+    "summary": [
+      "모든 요소가 같은 300ms·같은 곡선으로 한꺼번에 움직이는 게 AI 모션의 티 — '이 움직임이 무엇을 말하나'부터 정하라는 글",
+      "수치가 구체적: 요소 간 40~80ms 엇갈림, 퇴장은 등장의 2/3, 이동 8~16pt, 탭 반응 100ms 이내. 붙여 쓰는 프롬프트도 있다"
+    ],
+    "apply": "AI에 모션을 시키기 전 '타이밍 계획표'를 먼저 받아 검토하기",
+    "tags": [
+      "motion",
+      "interaction",
+      "prompt"
+    ],
+    "image": "https://pbs.twimg.com/amplify_video_thumb/2129555405428961280/img/TmtpdCjXlAK4B_vh.jpg",
+    "slack_ts": "1796618295.441469"
+  },
+  {
+    "id": "2129614689327816756",
+    "source": "X",
+    "url": "https://x.com/Rasmic/status/2129614689327816756",
+    "author": "@Rasmic",
+    "category": "AI",
+    "name": "Micky",
+    "avatar": "https://pbs.twimg.com/profile_images/2123223917414301696/hgj3u9RX_x96.jpg",
+    "title": "Mobbin 레퍼런스 → 디자인 시스템 추출 → 캔버스에서 다듬기",
+    "summary": [
+      "레퍼런스를 고른 뒤 바로 화면을 시키지 않고, 레퍼런스의 디자인 언어(타이포·컴포넌트·레이아웃·모션)를 먼저 캔버스 위 디자인 시스템으로 뽑아내는 순서",
+      "추출된 시스템을 캔버스 댓글로 고친 다음에야 에이전트에게 화면 제작을 맡긴다"
+    ],
+    "apply": "AI 화면 작업 전 '레퍼런스 → 시스템 한 장' 단계를 끼워 넣어보기",
+    "tags": [
+      "workflow",
+      "mobbin",
+      "designsystem"
+    ],
+    "image": "https://pbs.twimg.com/amplify_video_thumb/2128760337318981632/img/k98-y6c2TDJKYdQp.jpg",
+    "slack_ts": "1796618297.734439"
+  },
+  {
+    "id": "th_Dgm9SD_EhyY",
+    "source": "Threads",
+    "url": "https://www.threads.com/@woongstable/post/Dgm9SD_EhyY",
+    "author": "@woongstable",
+    "category": "AI",
+    "name": "woongstable",
+    "avatar": "https://raw.githubusercontent.com/sikisiki-ignite/design-daily/main/assets/avatars/woongstable.jpg",
+    "title": "디자이너가 바이브 코딩으로 자기 전용 도구를 만드는 흐름",
+    "summary": [
+      "SNS 규격별 제작 툴, 발표용 슬라이드 프로그램처럼 기존 툴을 참고해 내 워크플로에 맞는 도구를 직접 만드는 디자이너가 늘 것이라는 관점",
+      "화면엔 직접 만든 그래픽 라이브러리 도구가 보인다. 답글: md 파일 하나로는 안 되고 여러 규칙을 조합해야 하더라"
+    ],
+    "apply": "반복되는 리사이즈·내보내기 작업 하나를 개인 도구로 만들어보기",
+    "tags": [
+      "vibecoding",
+      "tools",
+      "한국어"
+    ],
+    "image": "https://raw.githubusercontent.com/sikisiki-ignite/design-daily/main/assets/images/th_Dgm9SD_EhyY.jpg",
+    "slack_ts": "1796618300.180679"
+  }
+]
