@@ -1,0 +1,132 @@
+[
+  {
+    "id": "th_Dgqm2EJoGkv",
+    "source": "Threads",
+    "url": "https://www.threads.com/@firerock31/post/Dgqm2EJoGkv",
+    "author": "@firerock31",
+    "category": "UI",
+    "name": "firerock31",
+    "avatar": "https://raw.githubusercontent.com/sikisiki-ignite/design-daily/main/assets/avatars/firerock31.jpg",
+    "title": "쥐는 손 모양에 맞춰 배열이 바뀌는 폴더블용 키보드",
+    "summary": [
+      "화면이 넓어졌다고 키보드를 그대로 늘리지 않고, 기기를 쥔 방식과 엄지가 닿는 범위에 맞춰 배치를 바꾼 일본어 키보드 앱 사례",
+      "영상에서 펼친 기기 아래쪽에 키보드가 엄지 쪽으로 모여 있고, 도구 막대도 그 위에 붙어 있다"
+    ],
+    "apply": "큰 화면·태블릿 대응 시 '늘리기' 대신 손이 닿는 영역 기준으로 조작부 재배치 검토",
+    "tags": [
+      "keyboard",
+      "foldable",
+      "ergonomics"
+    ],
+    "image": "https://raw.githubusercontent.com/sikisiki-ignite/design-daily/main/assets/images/th_Dgqm2EJoGkv.jpg",
+    "slack_ts": "1796697277.435369"
+  },
+  {
+    "id": "2129903189403340857",
+    "source": "X",
+    "url": "https://x.com/zafarlab/status/2129903189403340857",
+    "author": "@zafarlab",
+    "category": "UI",
+    "name": "Zafar Ismatullaev",
+    "avatar": "https://pbs.twimg.com/profile_images/1742420807899602944/TFMXXxMQ_x96.jpg",
+    "title": "무료 아이콘 2,429개 세트 (Keyline Icons)",
+    "summary": [
+      "같은 선 굵기·둥근 끝으로 통일된 라인 아이콘 대량 세트 — 생활·기기·커머스·개발 등 범주가 넓다",
+      "영상에서 하단 탭 바의 하트 아이콘이 점 입자로 퍼지며 채워지는 선택 효과도 보여준다"
+    ],
+    "apply": "앱 아이콘을 한 세트로 통일하고, 탭 선택 상태에만 채움·입자 효과를 줘보기",
+    "tags": [
+      "icons",
+      "resource",
+      "tabbar"
+    ],
+    "image": "https://pbs.twimg.com/amplify_video_thumb/2129903044628213760/img/8n9JZx7zF7_r6o6z.jpg",
+    "links": [
+      {
+        "title": "Keyline Icons",
+        "url": "https://keylineicons.com/",
+        "note": "무료 라인 아이콘 2,429개"
+      }
+    ],
+    "slack_ts": "1796697279.697029"
+  },
+  {
+    "id": "2129944031417577783",
+    "source": "X",
+    "url": "https://x.com/dishashah66/status/2129944031417577783",
+    "author": "@dishashah66",
+    "category": "UI",
+    "name": "Disha Shah",
+    "avatar": "https://pbs.twimg.com/profile_images/2082717609099939840/5ya7JMFK_x96.jpg",
+    "title": "디자인 시스템 색은 몇 개가 필요한가 — 토큰 이름 짓는 기준",
+    "summary": [
+      "단순한 제품엔 색을 과하게, 복잡한 제품엔 부족하게 잡는 실수가 흔하다는 관점 — 2년 뒤가 아니라 '다음 마일스톤'까지 필요한 만큼만",
+      "분석·운영 화면에선 초록 하나 빨강 하나로는 부족하다. 의미가 있는 색만 역할 토큰으로 정의하고, 이름은 팀과 AI가 헷갈리지 않게"
+    ],
+    "apply": "색 토큰을 '의미를 가진 색'과 장식 색으로 나눠 정리해보기",
+    "tags": [
+      "designsystem",
+      "color",
+      "tokens"
+    ],
+    "image": "https://pbs.twimg.com/amplify_video_thumb/2129943765985153024/img/Du2mz24aD4Ab-J57.jpg",
+    "slack_ts": "1796697281.943939"
+  },
+  {
+    "id": "2129746848600694952",
+    "source": "X",
+    "url": "https://x.com/Che0dan/status/2129746848600694952",
+    "author": "@Che0dan",
+    "category": "AI",
+    "name": "Che0dan",
+    "avatar": "https://pbs.twimg.com/profile_images/2104952855136452609/R3Po2-58_x96.jpg",
+    "title": "Anthropic 공식 디자인 스킬이 꼽은 'AI 웹 디자인의 티'",
+    "summary": [
+      "공식 frontend-design 스킬이 AI 화면을 비슷하게 만드는 패턴을 직접 꼽았다 — 크림 배경+세리프+Claude 주황, 검정+형광 포인트, 같은 둥근 카드",
+      "처방은 코드 전 색 4~6개·폰트·ASCII 와이어프레임 계획, 그리고 '액세서리 하나 빼기'(샤넬 규칙). 원문 확인"
+    ],
+    "apply": "AI 시안 리뷰 체크리스트에 이 패턴 넣기",
+    "tags": [
+      "frontenddesign",
+      "AIslop",
+      "한국어"
+    ],
+    "links": [
+      {
+        "title": "frontend-design SKILL.md (Anthropic)",
+        "url": "https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md",
+        "note": "원문"
+      }
+    ],
+    "slack_ts": "1796697284.199709"
+  },
+  {
+    "id": "2128564598034825353",
+    "source": "X",
+    "url": "https://x.com/willdphan/status/2128564598034825353",
+    "author": "@willdphan",
+    "category": "AI",
+    "name": "will",
+    "avatar": "https://pbs.twimg.com/profile_images/2069289986151878656/8d8gMA_E_x96.jpg",
+    "title": "UI 디자인을 조명·카메라 무빙이 있는 소개 영상으로 만드는 스킬",
+    "summary": [
+      "완성된 화면을 정적인 캡처 대신, 깊이감·조명·카메라 움직임이 있는 짧은 '공개' 영상으로 바꿔 주는 오픈소스 스킬",
+      "영상에서 기기 화면이 기울어진 채 빛을 받으며 다가오고, AI 응답 단계가 차례로 드러난다. 첫 결과가 아쉬우면 다이얼 조정 도구로 미세 조정"
+    ],
+    "apply": "포트폴리오·출시 소개용 화면을 짧은 공개 영상으로 만들어보기",
+    "tags": [
+      "showcase",
+      "motion",
+      "skill"
+    ],
+    "image": "https://pbs.twimg.com/amplify_video_thumb/2128564361799045120/img/sZ7ZKbuvKstIXmgV.jpg",
+    "links": [
+      {
+        "title": "willphan-skills (GitHub)",
+        "url": "https://github.com/willdphan/willphan-skills",
+        "note": "/ui-wireframe-reveal 포함"
+      }
+    ],
+    "slack_ts": "1796697286.583919"
+  }
+]
