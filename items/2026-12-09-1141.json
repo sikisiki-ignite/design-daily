@@ -1,0 +1,133 @@
+[
+  {
+    "id": "2130377754260734330",
+    "source": "X",
+    "url": "https://x.com/sqs/status/2130377754260734330",
+    "author": "@sqs",
+    "category": "UI",
+    "name": "Quinn Slack",
+    "avatar": "https://pbs.twimg.com/profile_images/1519180377604034560/NxI03WYE_x96.jpg",
+    "title": "에이전트 작업을 '결정 카드'로만 보여주는 화면 시안",
+    "summary": [
+      "작업 목록이나 대화창 대신, 사람이 정해야 할 질문 하나만 화면 가운데 띄우고 필요한 정보는 그때그때 만들어 보여주는 코딩 도구 시안",
+      "영상에서 카드마다 큰 질문 한 줄, 비교용 화면 캡처 두 장이나 선택지 두 개가 나오고, 아래 점으로 남은 결정 수를 보여준다. 오른쪽엔 관련 맥락과 후속 질문"
+    ],
+    "apply": "승인·검토가 쌓이는 화면을 목록 대신 '한 번에 한 결정' 카드 흐름으로 바꿔보기",
+    "tags": [
+      "agent-ui",
+      "decision",
+      "generative-ui"
+    ],
+    "image": "https://pbs.twimg.com/amplify_video_thumb/2130374325480124416/img/qiWl53gyWGLm1yy7.jpg",
+    "slack_ts": "1796792001.233849"
+  },
+  {
+    "id": "2130346948758847682",
+    "source": "X",
+    "url": "https://x.com/jubayer6910/status/2130346948758847682",
+    "author": "@jubayer6910",
+    "category": "UI",
+    "name": "Jubayer",
+    "avatar": "https://pbs.twimg.com/profile_images/2101928769833603072/HIS6zzhT_x96.jpg",
+    "title": "에이전트 관리 대시보드와 4단계 등록 모달",
+    "summary": [
+      "AI 에이전트를 '직원 계정'처럼 다루는 관리 화면 — 누가 맡았는지, 어떤 권한 범위인지, 인증 만료까지 얼마 남았는지를 한 표에 담았다",
+      "영상의 등록 모달은 신원→접근 범위→인증→검토 4단계. 권한마다 '승인 필요', '정책상 차단' 표시가 붙고 맨 아래에 위험도 요약이 나온다"
+    ],
+    "apply": "권한 설정 폼에서 항목별 승인·차단 상태와 전체 위험도 요약을 함께 보여주기",
+    "tags": [
+      "dashboard",
+      "permissions",
+      "modal"
+    ],
+    "image": "https://pbs.twimg.com/amplify_video_thumb/2130346925929205760/img/Qz9Us745oDBu4d0d.jpg",
+    "links": [
+      {
+        "title": "Agents page (Ingot UI)",
+        "url": "https://ingotui.com/components/auton-agents-page-16931634",
+        "note": "React 코드·Figma 복사 가능, 무료 복사는 횟수 제한"
+      }
+    ],
+    "slack_ts": "1796792003.466109"
+  },
+  {
+    "id": "2130015234593345716",
+    "source": "X",
+    "url": "https://x.com/maximepodgorski/status/2130015234593345716",
+    "author": "@maximepodgorski",
+    "category": "UI",
+    "name": "Max Podgorski",
+    "avatar": "https://pbs.twimg.com/profile_images/2108475086164443138/OWv4_KZc_x96.jpg",
+    "title": "올릴 때마다 다른 색으로 켜지는 유리 아이콘",
+    "summary": [
+      "아이콘 타일에 마우스를 올리면 유리 뒤에서 불이 들어오듯 색이 번지는 호버 효과 — 색을 고정하지 않고 매번 바꾸는 것이 포인트",
+      "영상에서 평소엔 흰 아이콘에 어두운 타일로 통일돼 있다가, 올린 타일만 보라·남색·하늘색 등으로 물들고 아이콘 색도 같이 바뀐다"
+    ],
+    "apply": "연동 서비스·도구 아이콘 줄에 '평소 단색, 호버 때만 색' 규칙 적용해보기",
+    "tags": [
+      "hover",
+      "icons",
+      "micro-interaction"
+    ],
+    "image": "https://pbs.twimg.com/amplify_video_thumb/2129164377697693696/img/7Z2DucW_VS-X1lAU.jpg",
+    "links": [
+      {
+        "title": "marked.dev",
+        "url": "https://marked.dev/",
+        "note": "작성자가 참고했다고 밝힌 사이트"
+      }
+    ],
+    "slack_ts": "1796792005.793759"
+  },
+  {
+    "id": "2130332458302230988",
+    "source": "X",
+    "url": "https://x.com/magdiel_rb/status/2130332458302230988",
+    "author": "@magdiel_rb",
+    "category": "AI",
+    "name": "Magdiel Silva",
+    "avatar": "https://pbs.twimg.com/profile_images/2065241054866010112/NpHV8Zhn_x96.jpg",
+    "title": "스크린샷 대신 실제 CSS 값을 읽혀 DESIGN.md 만들기",
+    "summary": [
+      "참고 사이트를 AI에 따라 그리게 할 때, 이미지를 보여주지 말고 브라우저에서 계산된 스타일 값을 직접 읽게 하라는 워크플로",
+      "원문에 붙여 쓸 프롬프트 두 개가 그대로 있다 — 값 추출용, 그리고 결과와 원본을 캡처해 맞을 때까지 고치게 하는 비교용"
+    ],
+    "apply": "레퍼런스 사이트의 글꼴·색·간격·모서리·그림자 값을 문서로 먼저 뽑고 그 문서만 보고 만들게 하기",
+    "tags": [
+      "design-md",
+      "workflow",
+      "prompt"
+    ],
+    "image": "https://pbs.twimg.com/amplify_video_thumb/2129919211002867712/img/9EanTaGRM__hVLAC.jpg",
+    "slack_ts": "1796792008.010759"
+  },
+  {
+    "id": "2130242314971099359",
+    "source": "X",
+    "url": "https://x.com/kgsi/status/2130242314971099359",
+    "author": "@kgsi",
+    "category": "AI",
+    "name": "こぎそ / Kogiso",
+    "avatar": "https://pbs.twimg.com/profile_images/2106765574747623424/YKS7OaPc_x96.jpg",
+    "title": "AI 도구에서 불러 쓰도록 만든 디자인 시스템 사례",
+    "summary": [
+      "컴포넌트 묶음이 아니라 '설계 원칙을 AI에게 넘기는 것'까지 범위로 잡은 일본 개발사의 디자인 시스템 공개 사례",
+      "소개 사이트 기준 구성은 Figma 라이브러리·가이드라인·React 패키지·Storybook에, 디자인-코드 연결과 시스템 확장용 스킬을 더한 형태. 예시 화면은 중고 교환·항공 예약·부동산 검색 등"
+    ],
+    "apply": "디자인 시스템 배포물에 'AI가 읽을 원칙·작성 규칙' 문서를 항목으로 추가",
+    "tags": [
+      "design-system",
+      "ai",
+      "code-connect"
+    ],
+    "image": "https://pbs.twimg.com/media/HZAkF5jasAATBmI?format=jpg&name=medium",
+    "links": [
+      {
+        "title": "Sun* Design System Nova",
+        "url": "https://nova.sun-asterisk.com/",
+        "note": "소개 사이트(일본어)"
+      }
+    ],
+    "slack_ts": "1796792010.285869"
+  }
+]
