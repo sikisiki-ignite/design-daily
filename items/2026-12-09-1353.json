@@ -1,0 +1,104 @@
+[
+  {
+    "id": "th_DgpDkfbErq2",
+    "source": "Threads",
+    "url": "https://www.threads.com/@uirazzak/post/DgpDkfbErq2",
+    "author": "@uirazzak",
+    "category": "UI",
+    "name": "uirazzak",
+    "avatar": "https://raw.githubusercontent.com/sikisiki-ignite/design-daily/main/assets/avatars/uirazzak.jpg",
+    "title": "아이콘 레일에서 펼쳐지는 유리 질감 사이드바",
+    "summary": [
+      "사이드바 하나로 접힘·펼침·하위 메뉴·상세 패널·라이트 모드까지 다섯 상태를 이어서 보여주는 금융 앱 모션 시안",
+      "영상에서 아이콘만 있는 얇은 레일이 메뉴로 넓어지고, 거래 항목을 누르면 같은 자리에서 최근 거래 목록과 '새 거래' 버튼으로 바뀐다. 아래쪽 초록 빛이 상태가 바뀌어도 유지된다"
+    ],
+    "apply": "사이드바를 페이지 이동 없이 '같은 자리에서 한 단계 더 들어가는' 패널로 써보기",
+    "tags": [
+      "sidebar",
+      "glass",
+      "motion"
+    ],
+    "image": "https://raw.githubusercontent.com/sikisiki-ignite/design-daily/main/assets/images/th_DgpDkfbErq2.jpg",
+    "slack_ts": "1796802492.066299"
+  },
+  {
+    "id": "2130212347939569881",
+    "source": "X",
+    "url": "https://x.com/sinasamaki/status/2130212347939569881",
+    "author": "@sinasamaki",
+    "category": "UI",
+    "name": "sinasamaki",
+    "avatar": "https://pbs.twimg.com/profile_images/1293214487013720065/Gssc4p8n_x96.jpg",
+    "title": "옆 버튼이 실제로 눌리는 요금제 페이지의 폰 그림",
+    "summary": [
+      "요금제 소개 영역의 기기 그림에 숨긴 장난 — 장식인 줄 알았던 옆면 버튼이 진짜 버튼처럼 동작한다",
+      "영상에서 전원 버튼을 누르면 구독 안내가 있던 화면이 꺼졌다가 시계만 있는 잠금 화면으로 켜진다. 배경은 무지개색 띠가 깔린 어두운 카드"
+    ],
+    "apply": "히어로 영역의 기기 목업에 눌러볼 수 있는 작은 반응 하나 넣어보기",
+    "tags": [
+      "easter-egg",
+      "pricing",
+      "interaction"
+    ],
+    "image": "https://pbs.twimg.com/ext_tw_video_thumb/2130212315790299136/pu/img/d1Tey7NxJWwnjy-A.jpg",
+    "slack_ts": "1796802494.377909"
+  },
+  {
+    "id": "2130335832057802795",
+    "source": "X",
+    "url": "https://x.com/strongeron/status/2130335832057802795",
+    "author": "@strongeron",
+    "category": "AI",
+    "name": "Gleb Stroganov",
+    "avatar": "https://pbs.twimg.com/profile_images/1090512627502120960/hkHwRYPD_x96.jpg",
+    "title": "AI로 만든 UI의 디자인 시스템 이탈을 찾아 주는 감사 플러그인",
+    "summary": [
+      "AI로 화면을 빨리 만들수록 쌓이는 문제(안 쓰는 컴포넌트, 직접 박은 색, 포커스 없는 버튼)를 세어서 고칠 목록으로 바꿔 주는 오픈소스 도구",
+      "이미지의 보고서는 '고칠 것 / 지켜볼 것'으로 나뉘고, 색은 값마다 역할 이름을 제안한 뒤 사람이 승인해야 바뀐다. 정확도·비용 수치는 작성자 측 자체 테스트"
+    ],
+    "apply": "토큰 밖 색·크기 사용 횟수를 주기적으로 세어 디자인 시스템 건강 지표로 삼기",
+    "tags": [
+      "design-system",
+      "audit",
+      "plugin"
+    ],
+    "image": "https://pbs.twimg.com/media/HZBlihSWYAAihwV?format=jpg&name=medium",
+    "links": [
+      {
+        "title": "design-system-audit (GitHub)",
+        "url": "https://github.com/strongeron/design-system-audit",
+        "note": "React·Astro·Svelte·Vue 대상 플러그인"
+      }
+    ],
+    "slack_ts": "1796802496.721339"
+  },
+  {
+    "id": "2130490798693404968",
+    "source": "X",
+    "url": "https://x.com/ymrl/status/2130490798693404968",
+    "author": "@ymrl",
+    "category": "AI",
+    "name": "ymrl",
+    "avatar": "https://pbs.twimg.com/profile_images/3781313655/ebec916948995a0c4eea3e31a66e5d51_x96.png",
+    "title": "컴포넌트 약 110개의 겉모습 개편을 AI 스킬로 나눠 진행한 기록",
+    "summary": [
+      "일본 회계 서비스 회사의 디자인 시스템 개편 후기 — 핵심은 '사람이 판단할 것'과 '절차로 확인할 것'을 먼저 나눈 것",
+      "작업을 준비·조사·구현·검증·마무리 5단계 스킬로 쪼개고 완료 조건을 9개로 고정했다. Figma와 토큰 값이 어긋나면 어느 쪽을 고칠지는 사람이 정하고, 확인 못 한 값은 AI가 채우지 않고 멈춘다"
+    ],
+    "apply": "디자인 시스템 개편 시 '기존 모습은 그대로, 새 모습은 Figma와 일치'를 완료 조건으로 명문화",
+    "tags": [
+      "design-system",
+      "skill",
+      "workflow"
+    ],
+    "links": [
+      {
+        "title": "freee Developers Hub 글",
+        "url": "https://developers.freee.co.jp/entry/design-system-claude-code-skills",
+        "note": "일본어, 개편 전후 비교 이미지 포함"
+      }
+    ],
+    "image": "https://raw.githubusercontent.com/sikisiki-ignite/design-daily/main/assets/images/2130490798693404968.jpg",
+    "slack_ts": "1796802499.174669"
+  }
+]
