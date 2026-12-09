@@ -1,0 +1,124 @@
+[
+  {
+    "id": "2129733647095804387",
+    "source": "X",
+    "url": "https://x.com/RaminNasibov/status/2129733647095804387",
+    "author": "@RaminNasibov",
+    "category": "UI",
+    "name": "Ramin Nasibov",
+    "avatar": "https://pbs.twimg.com/profile_images/2006792793650323456/WI88G3rp_x96.jpg",
+    "title": "아치 칸에 조명을 하나씩 세운 램프 쇼핑몰 화면",
+    "summary": [
+      "상품 4개를 색이 다른 아치 칸에 하나씩 세워, 목록 화면 자체가 진열장처럼 보이게 한 조명 쇼핑몰 시안",
+      "영상에서 칸을 누르면 그 칸의 색이 화면 전체로 번지며 상세로 넘어가고, 다크 모드로 바꾸면 램프에 불이 켜진 사진으로 바뀐다"
+    ],
+    "apply": "다크 모드를 색 반전이 아니라 제품의 '밤 장면'으로 연출해보기",
+    "tags": [
+      "web",
+      "ecommerce",
+      "dark-mode"
+    ],
+    "image": "https://pbs.twimg.com/ext_tw_video_thumb/2129733630712782848/pu/img/NxvJrwixPdxY-I89.jpg",
+    "slack_ts": "1796784104.821849"
+  },
+  {
+    "id": "2129886470009946152",
+    "source": "X",
+    "url": "https://x.com/eagledev_/status/2129886470009946152",
+    "author": "@eagledev_",
+    "category": "UI",
+    "name": "Vighnesh Bangar",
+    "avatar": "https://pbs.twimg.com/profile_images/2058470402356297728/p-LQKDZG_x96.jpg",
+    "title": "플러그인 상세 화면 — 만든 곳 정보를 호버 카드로",
+    "summary": [
+      "연동 플러그인 상세에서 '누가 만들었는지'를 인증 배지와 호버 카드로 풀어, 권한을 주기 전에 믿을 근거부터 보여주는 다크 화면",
+      "할 수 있는 일을 검색·초안·보내기·삭제처럼 한 줄씩 나열하고, 맨 아래에 제공자 사이트·개인정보 정책·도움말을 모았다"
+    ],
+    "apply": "외부 연동·권한 요청 화면에 제공자 신뢰 정보(인증, 정책 링크)를 한곳에 묶어 배치",
+    "tags": [
+      "plugin",
+      "detail-page",
+      "trust"
+    ],
+    "image": "https://pbs.twimg.com/media/HY7gb6fakAATmhi?format=jpg&name=900x900",
+    "slack_ts": "1796784106.855589"
+  },
+  {
+    "id": "2129782425035350393",
+    "source": "X",
+    "url": "https://x.com/ShareX/status/2129782425035350393",
+    "author": "@ShareX",
+    "category": "UI",
+    "name": "ShareX",
+    "avatar": "https://pbs.twimg.com/profile_images/1484790894234644484/abfuRQ2O_x96.png",
+    "title": "익숙한 배치는 두고 겉모습만 바꾼 리디자인 시안 4종",
+    "summary": [
+      "새 UI에 불만이 나오자, 배치는 그대로 두고 표현만 다른 시안 4개를 공개해 사용자에게 고르게 한 사례",
+      "같은 사이드바·썸네일 격자에서 달라지는 것은 아이콘 색(단색/컬러), 메뉴 묶음 제목 유무, 파일 이름·상태 표시 위치(썸네일 위/아래)"
+    ],
+    "apply": "리디자인 반발이 있을 때 구조는 고정하고 표현 변수만 바꾼 시안으로 선호 확인",
+    "tags": [
+      "redesign",
+      "desktop-app",
+      "feedback"
+    ],
+    "image": "https://pbs.twimg.com/media/HY6BSBvWUAAvWZY?format=jpg&name=medium",
+    "slack_ts": "1796784109.260669"
+  },
+  {
+    "id": "2130002371925409924",
+    "source": "X",
+    "url": "https://x.com/sidborderwala/status/2130002371925409924",
+    "author": "@sidborderwala",
+    "category": "AI",
+    "name": "Siddharth Borderwala",
+    "avatar": "https://pbs.twimg.com/profile_images/1917577657127985152/2Iu6qjhA_x96.jpg",
+    "title": "디자이너 없는 3인 팀의 에이전트 디자인 프로세스",
+    "summary": [
+      "핵심은 프롬프트가 아니라 준비 작업 — 브랜드 원본 파일에 '어디에 무엇이 있고 무슨 용도인지' 색인과 주석을 달아 에이전트가 기존 자산을 찾아 쓰게 했다",
+      "2분 반 영상에서 캔버스에 단계 목록을 적어 두고, 로그인 화면 시안을 나란히 놓아 비교하는 모습이 나온다"
+    ],
+    "apply": "디자인 파일에 에이전트용 색인(자산 위치·용도)과 '확정 시안' 묶음을 따로 두기",
+    "tags": [
+      "workflow",
+      "agent",
+      "mcp"
+    ],
+    "image": "https://pbs.twimg.com/amplify_video_thumb/2130001899684585472/img/I8N1p0jB8GfK0e5D.jpg",
+    "slack_ts": "1796784111.779809"
+  },
+  {
+    "id": "2129945820199796932",
+    "source": "X",
+    "url": "https://x.com/cy_burns/status/2129945820199796932",
+    "author": "@cy_burns",
+    "category": "AI",
+    "name": "cyrus",
+    "avatar": "https://pbs.twimg.com/profile_images/2128919340414042113/qI2ZbPDo_x96.jpg",
+    "title": "에이전트가 HTML/CSS로 직접 그리는 무료 디자인 캔버스",
+    "summary": [
+      "캔버스의 레이어가 실제 HTML/CSS라서, 에이전트가 그린 시안을 그대로 반응형 확인·프로토타입·코드 동기화에 쓰는 도구",
+      "속도·비용 비교 수치는 제작사가 같은 프롬프트로 직접 잰 것이고, 품질은 경쟁 도구가 근소하게 앞선 회차도 있었다고 스레드에서 밝혔다"
+    ],
+    "apply": "에이전트로 시안을 뽑을 때 화면 폭을 바꿔가며 반응형까지 캔버스에서 확인",
+    "tags": [
+      "canvas",
+      "agent",
+      "html"
+    ],
+    "image": "https://pbs.twimg.com/amplify_video_thumb/2129944895913967617/img/zQO5sd7fe76YOXzF.jpg",
+    "links": [
+      {
+        "title": "Raylight",
+        "url": "https://www.raylight.app/",
+        "note": "무료로 써볼 수 있는 캔버스"
+      },
+      {
+        "title": "비교 테스트 방법",
+        "url": "https://www.raylight.app/compare/raylight-vs-paper-vs-figma",
+        "note": "제작사 자체 측정"
+      }
+    ],
+    "slack_ts": "1796784114.066169"
+  }
+]
