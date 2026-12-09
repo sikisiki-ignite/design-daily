@@ -1,0 +1,68 @@
+[
+  {
+    "id": "2130378488247144500",
+    "source": "X",
+    "url": "https://x.com/oreo_design/status/2130378488247144500",
+    "author": "@oreo_design",
+    "category": "UI",
+    "name": "Oreo Design",
+    "avatar": "https://pbs.twimg.com/profile_images/2025397200927555586/k4H4hx86_x96.jpg",
+    "title": "AI가 쌓은 '기억'을 관리하는 데스크톱 앱 화면",
+    "summary": [
+      "AI가 무엇을 기억하고 있는지를 사용자에게 보여주는 화면을 대시보드가 아니라 일기장처럼 풀어낸 시안",
+      "홈은 세리프 제목 아래 오늘의 요약 글, 기억·주제 수 네 칸, '장기 기억 2개 저장' 같은 타임라인 순서. 로고와 브랜드 이미지까지 한 묶음으로 올렸다"
+    ],
+    "apply": "AI 기능의 '무엇을 기억·학습했는지' 화면을 숫자보다 날짜별 기록 중심으로 구성",
+    "tags": [
+      "agent-ui",
+      "memory",
+      "desktop-app"
+    ],
+    "image": "https://pbs.twimg.com/media/HZCf2k-akAAdqLc?format=jpg&name=medium",
+    "slack_ts": "1796804639.023379"
+  },
+  {
+    "id": "th_DgrO7IuDTx2",
+    "source": "Threads",
+    "url": "https://www.threads.com/@nexuxlab/post/DgrO7IuDTx2",
+    "author": "@nexuxlab",
+    "category": "UI",
+    "name": "nexuxlab",
+    "avatar": "https://raw.githubusercontent.com/sikisiki-ignite/design-daily/main/assets/avatars/nexuxlab.jpg",
+    "title": "에이전트를 도시 지도의 건물로 보여주는 운영 대시보드",
+    "summary": [
+      "여러 AI 에이전트의 상태를 표 대신 입체 도시 지도로 보여주는 운영 화면 컨셉 — 건물 하나가 에이전트 하나",
+      "영상에서 실패한 에이전트는 빨간 점, 승인이 필요한 건물엔 말풍선이 붙고, 누르면 환불 건의 금액·근거·확신도와 거절/수정/승인 버튼이 지도 위 카드로 뜬다"
+    ],
+    "apply": "모니터링 화면에서 '사람 승인이 필요한 건'을 지도·도식 위에 바로 띄워 그 자리에서 처리",
+    "tags": [
+      "dashboard",
+      "agent-ui",
+      "isometric"
+    ],
+    "image": "https://raw.githubusercontent.com/sikisiki-ignite/design-daily/main/assets/images/th_DgrO7IuDTx2.jpg",
+    "slack_ts": "1796804641.385379"
+  },
+  {
+    "id": "2130391294362943547",
+    "source": "X",
+    "url": "https://x.com/Ayoubka_/status/2130391294362943547",
+    "author": "@Ayoubka_",
+    "category": "AI",
+    "name": "Ayoub kada",
+    "avatar": "https://pbs.twimg.com/profile_images/2101079303396237312/vQ8id4N__x96.jpg",
+    "title": "Figma로 그리고 AI가 실제 앱으로 만든 인터랙션 4종",
+    "summary": [
+      "화면은 전부 Figma에서 직접 그리고 구현만 AI에 맡겨, 목업이 아닌 실제 iOS 앱으로 돌아가는 인터랙션을 만든 사례",
+      "7초 영상에 네 화면이 한꺼번에 나온다 — 여행 앱 첫 화면의 입체 여행가방, 경품 카드, 꺼내 고르는 카세트테이프 선반, 동그란 얼굴 사진 묶음"
+    ],
+    "apply": "온보딩 첫 화면에 서비스 주제를 담은 '만져지는 오브젝트' 하나를 중심에 두기",
+    "tags": [
+      "swiftui",
+      "interaction",
+      "figma"
+    ],
+    "image": "https://pbs.twimg.com/amplify_video_thumb/2130391254793924608/img/In7Dz9y2m1HNCG2i.jpg",
+    "slack_ts": "1796804643.332519"
+  }
+]
