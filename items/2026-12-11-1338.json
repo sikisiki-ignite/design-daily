@@ -1,0 +1,126 @@
+[
+  {
+    "id": "2130814109780267022",
+    "source": "X",
+    "url": "https://x.com/oleh_design/status/2130814109780267022",
+    "author": "@oleh_design",
+    "category": "UI",
+    "name": "Oleh",
+    "avatar": "https://pbs.twimg.com/profile_images/2108471989526519808/HWeeFZas_x96.jpg",
+    "title": "Figma 유리 효과 설정값 레시피 10종",
+    "summary": [
+      "Figma 유리 효과의 슬라이더 다섯 개(굴절·깊이·분산·서리·빛)를 어떻게 맞추면 어떤 인상이 되는지 카드 10장으로 정리한 자료",
+      "카드마다 이름과 용도, 수치가 같이 적혀 있다. 글을 얹는 패널은 굴절을 낮추고 서리를 올린 쪽, 장식용 렌즈·물방울은 굴절을 끝까지 올리고 서리를 0으로 둔 쪽으로 갈린다"
+    ],
+    "apply": "유리 효과를 쓸 때 '읽는 면'과 '장식 면'의 설정값을 따로 정해 스타일로 등록",
+    "tags": [
+      "figma",
+      "glass",
+      "effects"
+    ],
+    "image": "https://pbs.twimg.com/media/HZIsE2LWwAAOWO3?format=jpg&name=large",
+    "slack_ts": "1796969874.642169"
+  },
+  {
+    "id": "2131145252257902941",
+    "source": "X",
+    "url": "https://x.com/sitenley/status/2131145252257902941",
+    "author": "@sitenley",
+    "category": "UI",
+    "name": "Mertcan",
+    "avatar": "https://pbs.twimg.com/profile_images/1913389697943916544/c7DmG44F_x96.jpg",
+    "title": "AI 답변을 링크 목록 대신 지도로 보여주는 채팅 컴포넌트",
+    "summary": [
+      "장소를 묻는 질문에 글 대신 '조작할 수 있는 지도'로 답하는 채팅 UI 컴포넌트 시안",
+      "영상에서 답변 안에 지도와 식당 카드 세 장이 나란히 나오고, 지도를 넓히면 사진 핀이 흩어진다. 핀을 누르면 오른쪽에 사진·평점·추천 메뉴와 길찾기/전화/웹/공유 버튼이 있는 상세 패널이 열린다"
+    ],
+    "apply": "AI 답변 유형별(장소·일정·비교)로 글 대신 쓸 전용 카드 형태를 정의해보기",
+    "tags": [
+      "generative-ui",
+      "map",
+      "chat"
+    ],
+    "image": "https://pbs.twimg.com/amplify_video_thumb/2131144859079573504/img/MRf8cgn3Q-fkoU9y.jpg",
+    "links": [
+      {
+        "title": "Board UI",
+        "url": "https://www.boardui.com/",
+        "note": "작성자가 만드는 컴포넌트 라이브러리"
+      }
+    ],
+    "slack_ts": "1796969876.945169"
+  },
+  {
+    "id": "th_Dgw8ZNCEhKp",
+    "source": "Threads",
+    "url": "https://www.threads.com/@hoodi_ux/post/Dgw8ZNCEhKp",
+    "author": "@hoodi_ux",
+    "category": "AI",
+    "name": "hoodi_ux",
+    "avatar": "https://raw.githubusercontent.com/sikisiki-ignite/design-daily/main/assets/avatars/hoodi_ux.jpg",
+    "title": "AI에 카드 배치를 시킬 때 쓰는 레이아웃 용어 6가지",
+    "summary": [
+      "화면 배치를 길게 풀어 설명하는 대신 레이아웃 이름 하나로 지시하자는 한국어 정리 글 — 용어마다 붙여 쓸 예시 프롬프트가 있다",
+      "첫 장 이미지에 6가지 배치가 회색 뼈대 그림으로 한눈에 정리돼 있고, 스레드 7개에 여행·쇼핑·중고 거래 등 화면별 예시가 이어진다"
+    ],
+    "apply": "팀에서 자주 쓰는 카드 배치에 이름을 붙여 AI 지시와 디자인 리뷰에 같이 쓰기",
+    "tags": [
+      "layout",
+      "prompt",
+      "korean"
+    ],
+    "image": "https://raw.githubusercontent.com/sikisiki-ignite/design-daily/main/assets/images/th_Dgw8ZNCEhKp.jpg",
+    "slack_ts": "1796969878.880229"
+  },
+  {
+    "id": "2130857498949169598",
+    "source": "X",
+    "url": "https://x.com/jaksen/status/2130857498949169598",
+    "author": "@jaksen",
+    "category": "AI",
+    "name": "Jaksen",
+    "avatar": "https://pbs.twimg.com/profile_images/2099257715214221317/6MoAM8ff_x96.jpg",
+    "title": "기존 아이콘 스타일에 맞춰 새 아이콘을 그려 주는 오픈소스 스킬",
+    "summary": [
+      "AI가 아이콘을 '그림'이 아니라 격자와 선 굵기 규칙을 지키는 벡터로 그리게 하는 스킬 — 앱에 이미 쓰는 아이콘에 맞추거나 새 세트를 만든다",
+      "영상에서 격자·기준선 위에 하트와 저장 아이콘이 선으로 그려지고, 마지막에 아이콘 20개가 한 세트로 나온다. 저장소 설명상 작은 크기·밝은/어두운 배경에서 글자 옆에 놓고 확인까지 한다"
+    ],
+    "apply": "부족한 아이콘을 채울 때 기존 세트의 선 굵기·모서리 규칙을 먼저 읽혀 맞춰 그리게 하기",
+    "tags": [
+      "icons",
+      "skill",
+      "svg"
+    ],
+    "image": "https://pbs.twimg.com/amplify_video_thumb/2130857226860437504/img/TpM1a14XZNWfNHpM.jpg",
+    "links": [
+      {
+        "title": "icon-design (GitHub)",
+        "url": "https://github.com/Jaksenc/icon-design",
+        "note": "Claude Code·Codex·Cursor용"
+      }
+    ],
+    "slack_ts": "1796969881.173409"
+  },
+  {
+    "id": "2131071452292206726",
+    "source": "X",
+    "url": "https://x.com/figma/status/2131071452292206726",
+    "author": "@figma",
+    "category": "AI",
+    "name": "Figma",
+    "avatar": "https://pbs.twimg.com/profile_images/2068849889753333760/YE3KJq___x96.jpg",
+    "title": "Figma 에이전트로 프로토타입 연결·모션까지 말로 만들기",
+    "summary": [
+      "프레임 사이 연결선을 손으로 잇지 않고, 에이전트에게 흐름을 설명해 프로토타입을 만들게 하는 Figma 공식 업데이트",
+      "영상에서 저축 앱 화면 다섯 장을 선택해 한 문장으로 요청하면 빠진 화면이 추가되고 연결선이 생긴다. 에이전트가 바꾼 내용을 목록으로 보고하고, 끝에 색종이가 터지는 축하 화면이 재생된다"
+    ],
+    "apply": "시안 프레임만 준비해 두고 화면 전환·누락 화면 보완을 에이전트에게 맡겨 초안 프로토타입 만들기",
+    "tags": [
+      "figma",
+      "prototype",
+      "agent"
+    ],
+    "image": "https://pbs.twimg.com/amplify_video_thumb/2131069731973345280/img/iWfsITU7QIyqYVaC.jpg",
+    "slack_ts": "1796969883.459139"
+  }
+]
