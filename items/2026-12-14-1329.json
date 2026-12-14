@@ -1,0 +1,89 @@
+[
+  {
+    "id": "2131795494972338687",
+    "source": "X",
+    "url": "https://x.com/HelalHossain09/status/2131795494972338687",
+    "author": "@HelalHossain09",
+    "category": "UI",
+    "name": "Helal",
+    "avatar": "https://pbs.twimg.com/profile_images/2127418964464873472/LIt1n64m_x96.jpg",
+    "title": "로고 하나로 첫 화면부터 가입 완료까지 이어지는 온보딩",
+    "summary": [
+      "가입 흐름의 화면마다 같은 로고 오브젝트를 등장시켜, 단계가 바뀌어도 한 흐름으로 느껴지게 한 음성 변환 앱 시안",
+      "영상에서 첫 화면의 로고가 가입 폼 위로 올라가 떠 있고, 화면 전환 때는 로고가 빛나는 판으로 녹아든다. 완료 화면에선 로고에서 줄이 내려와 '가입 완료' 카드를 매단 채 색종이가 터진다"
+    ],
+    "apply": "온보딩 단계마다 같은 브랜드 요소를 이어 등장시켜 전환을 연결해보기",
+    "tags": [
+      "onboarding",
+      "motion",
+      "brand"
+    ],
+    "image": "https://pbs.twimg.com/amplify_video_thumb/2131794971024084992/img/PsB1B5_wAQbH3TAz.jpg",
+    "slack_ts": "1797233692.835429"
+  },
+  {
+    "id": "2132250952111718641",
+    "source": "X",
+    "url": "https://x.com/VerdeSelvans/status/2132250952111718641",
+    "author": "@VerdeSelvans",
+    "category": "UI",
+    "name": "Bradley",
+    "avatar": "https://pbs.twimg.com/profile_images/2036463593378684928/IXUddmSP_x96.jpg",
+    "title": "메신저 앱의 새 유리 질감 UI를 실제 폰으로 찍은 영상",
+    "summary": [
+      "널리 쓰는 메신저 앱이 iOS 유리 질감 스타일로 바뀐 모습을 시안이 아니라 실제 기기에서 손으로 조작하며 보여주는 짧은 영상",
+      "영상은 채팅 목록 상단(검색창·필터 칩)을 손가락으로 누르고 끄는 장면 위주다. 답글에선 같은 앱의 다른 OS 버전과 비교하는 의견이 많았다"
+    ],
+    "apply": "유리 효과 시안은 정지 화면이 아니라 실제 기기에서 눌러 보며 반응을 확인하기",
+    "tags": [
+      "liquid-glass",
+      "ios",
+      "messenger"
+    ],
+    "image": "https://pbs.twimg.com/amplify_video_thumb/2132250844141961216/img/x4EeZHNGW3iTHrZE.jpg",
+    "slack_ts": "1797233695.163189"
+  },
+  {
+    "id": "2132271327876874319",
+    "source": "X",
+    "url": "https://x.com/felixleezd/status/2132271327876874319",
+    "author": "@felixleezd",
+    "category": "AI",
+    "name": "Felix Lee",
+    "avatar": "https://pbs.twimg.com/profile_images/1990303172867592192/9mns7ZpT_x96.jpg",
+    "title": "새 AI 모델로 처음부터 만든 위젯 카드 모음",
+    "summary": [
+      "최근 나온 AI 모델에게 처음부터 맡겨 만든 위젯 카드 여러 장 — 과장 없이 결과물만 보여주는 글이라 품질 수준을 가늠하기 좋다",
+      "영상에서 음악 재생·날씨·집중 타이머·물 마시기·메모·사진 묶음 같은 카드가 격자로 놓여 있고, 하나씩 확대되며 눌러 보는 동작까지 들어 있다. 카드마다 재질과 색이 달라도 모서리·여백은 고르다"
+    ],
+    "apply": "새 모델을 시험할 때 위젯 카드처럼 작은 단위를 여러 장 만들게 해 일관성부터 확인",
+    "tags": [
+      "widgets",
+      "ai-ui",
+      "generation"
+    ],
+    "image": "https://pbs.twimg.com/amplify_video_thumb/2132271119722000384/img/-P0O8OY0SxFsznHm.jpg",
+    "slack_ts": "1797233697.498239"
+  },
+  {
+    "id": "2132108513027690880",
+    "source": "X",
+    "url": "https://x.com/chahakkkkkk/status/2132108513027690880",
+    "author": "@chahakkkkkk",
+    "category": "AI",
+    "name": "Chahak Arora",
+    "avatar": "https://pbs.twimg.com/profile_images/2128917230092267521/5KKW6gOy_x96.jpg",
+    "title": "Figma에 AI를 붙여 쓰는 디자이너의 6단계 작업 순서",
+    "summary": [
+      "짧지만 순서가 분명한 디자이너의 AI 작업법 — 핵심은 4pt 간격·오토레이아웃 같은 규칙을 먼저 정해 두고, 모듈마다 대화를 따로 여는 것",
+      "답글에서 검토·수정은 주로 초반에 몰려 있다고 밝혔다. 종이 와이어프레임으로 세부까지 정해서 넘기기 때문에 나중에 고칠 일이 거의 없다는 설명"
+    ],
+    "apply": "AI에 맡기기 전 간격 단위·오토레이아웃 규칙을 문서로 고정하고, 화면 모듈별로 대화를 나누기",
+    "tags": [
+      "figma",
+      "workflow",
+      "rules"
+    ],
+    "slack_ts": "1797233699.772099"
+  }
+]
