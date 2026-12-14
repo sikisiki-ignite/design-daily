@@ -1,0 +1,119 @@
+[
+  {
+    "id": "2131737088416469378",
+    "source": "X",
+    "url": "https://x.com/walebuilds_/status/2131737088416469378",
+    "author": "@walebuilds_",
+    "category": "UI",
+    "name": "Olawale Balo",
+    "avatar": "https://pbs.twimg.com/profile_images/2102226169634418688/SPEPPdng_x96.jpg",
+    "title": "브랜드 색을 투명도로 흐리지 말고 '계산된 반투명 HEX'로",
+    "summary": [
+      "브랜드 색에 불투명도만 낮추면 배경색과 섞여 탁해진다 — 원하는 연한 색이 나오도록 거꾸로 계산한 반투명 값을 쓰자는 팁",
+      "첨부 이미지에 50%·20% 두 단계로 일반 불투명도와 계산값을 나란히 비교하고, 계산 공식과 AI에 붙여 쓸 요청 문장까지 넣었다. 밝은·어두운 배경은 값을 따로 구해야 한다고 답글에서 밝혔다"
+    ],
+    "apply": "연한 브랜드 색 배경·선택 상태를 불투명도 대신 배경별 계산된 토큰으로 정의",
+    "tags": [
+      "color",
+      "tokens",
+      "opacity"
+    ],
+    "image": "https://pbs.twimg.com/media/HZVzX6JWgAAp6sL?format=jpg&name=medium",
+    "slack_ts": "1797222596.502679"
+  },
+  {
+    "id": "th_Dg27KJ-CaOP",
+    "source": "Threads",
+    "url": "https://www.threads.com/@pablostanley/post/Dg27KJ-CaOP",
+    "author": "@pablostanley",
+    "category": "UI",
+    "name": "pablostanley",
+    "avatar": "https://raw.githubusercontent.com/sikisiki-ignite/design-daily/main/assets/avatars/pablostanley.jpg",
+    "title": "AI 비서 앱의 세부 디자인을 1분 영상으로 훑기",
+    "summary": [
+      "디자이너가 직접 참여한 AI 비서 앱의 작은 디테일을 모아 보여주는 영상 — 기능 소개가 아니라 화면의 결을 보는 자료",
+      "영상에서 대화 말풍선 안의 밑줄 친 할 일 링크, 대화가 폴더로 묶일 때 붙는 태그 칩, 만든 결과물을 썸네일 격자로 모은 화면, 항공편·서명 요청이 위젯 카드로 뜨는 장면이 이어진다"
+    ],
+    "apply": "AI 답변 속 '할 일·일정·파일'을 글 대신 눌러볼 수 있는 칩·카드로 바꿀 곳 찾아보기",
+    "tags": [
+      "ai-app",
+      "details",
+      "chat-ui"
+    ],
+    "image": "https://raw.githubusercontent.com/sikisiki-ignite/design-daily/main/assets/images/th_Dg27KJ-CaOP.jpg",
+    "slack_ts": "1797222598.857749"
+  },
+  {
+    "id": "2131062020774428757",
+    "source": "X",
+    "url": "https://x.com/NilsEdison/status/2131062020774428757",
+    "author": "@NilsEdison",
+    "category": "UI",
+    "name": "RM",
+    "avatar": "https://pbs.twimg.com/profile_images/1878738861997580288/bRUsGyDZ_x96.jpg",
+    "title": "화면 크기 대신 '상황'에 따라 바뀌는 UI 실험",
+    "summary": [
+      "반응형의 기준을 기기 폭이 아니라 시간·장소·집중도 같은 사용 상황으로 바꿔 보는 실험 — 겉모습은 무시하고 구조를 보라고 작성자가 밝혔다",
+      "영상에서 가운데 카페 메뉴 화면 주위로 '더 차분하게', '더 대담하게' 같은 변형 8개가 둘러 있고, 왼쪽 슬라이더(조용함↔시끄러움 등)를 움직이면 가운데 화면의 밀도와 구성이 바뀐다"
+    ],
+    "apply": "주요 화면을 '바쁠 때 / 여유 있을 때' 두 상황으로 나눠 정보 밀도를 다르게 그려보기",
+    "tags": [
+      "adaptive-ui",
+      "experiment",
+      "context"
+    ],
+    "image": "https://pbs.twimg.com/amplify_video_thumb/2131061525284601857/img/lwF-si0pqqN6dT4O.jpg",
+    "slack_ts": "1797222601.077889"
+  },
+  {
+    "id": "2131272130025357422",
+    "source": "X",
+    "url": "https://x.com/kgsi/status/2131272130025357422",
+    "author": "@kgsi",
+    "category": "AI",
+    "name": "こぎそ / Kogiso",
+    "avatar": "https://pbs.twimg.com/profile_images/2106765574747623424/YKS7OaPc_x96.jpg",
+    "title": "Figma 시안 대신 AI 프로토타입과 '결정 이유 문서'로 넘긴 기록",
+    "summary": [
+      "일본 SaaS 회사 디자이너가 개발 전달물을 프로토타입·결정 이유 문서·전달 문서 세 가지로 바꾼 후기 — 화면 7개, 상태 87가지의 빠진 경우를 출시 전에 찾았다",
+      "인상적인 건 주의 장치 — 정식 컴포넌트와 임시로 만든 부품을 문서 맨 앞에 구분해 적고, 화면마다 '확정/검토 중' 라벨을 붙인다. 초기 아이디어 단계엔 일부러 프로토타입을 만들지 않는다"
+    ],
+    "apply": "프로토타입을 넘길 때 화면마다 '확정 / 검토 중' 표시를 붙여 완성품으로 오해받지 않게 하기",
+    "tags": [
+      "handoff",
+      "prototype",
+      "process"
+    ],
+    "image": "https://raw.githubusercontent.com/sikisiki-ignite/design-daily/main/assets/images/2131272130025357422.jpg",
+    "links": [
+      {
+        "title": "원문 블로그 글 (nulab)",
+        "url": "https://nulab.com/ja/blog/nulab/when-the-prototype-becomes-the-spec/",
+        "note": "일본어"
+      }
+    ],
+    "slack_ts": "1797222602.949889"
+  },
+  {
+    "id": "2131425297534681377",
+    "source": "X",
+    "url": "https://x.com/keviduk/status/2131425297534681377",
+    "author": "@keviduk",
+    "category": "AI",
+    "name": "kevin",
+    "avatar": "https://pbs.twimg.com/profile_images/2130414327634989056/FeBAKj0A_x96.png",
+    "title": "AI로 만든 화면이 '영혼 없어' 보이는 이유와 디자이너의 작업 순서",
+    "summary": [
+      "AI 결과물이 밋밋한 건 도구 탓이 아니라 아무도 '어떤 느낌이어야 하는지' 정하지 않아서라는 디자이너의 글 — 모서리·간격·회색 테두리·메뉴가 열리는 방향을 예로 든다",
+      "작업 순서가 구체적이다. Figma에서 2~3개 방향을 팀과 먼저 정하고, 드롭다운 같은 컴포넌트는 첫 세트만 직접 그린 뒤 나머지 상태 추가는 에이전트에 맡긴다. 끝에 참고 사이트·사람·스킬 목록이 있다"
+    ],
+    "apply": "컴포넌트의 첫 세트(모양·느낌)는 직접 그리고, 나머지 상태 확장만 에이전트에 맡기기",
+    "tags": [
+      "craft",
+      "workflow",
+      "design-system"
+    ],
+    "image": "https://pbs.twimg.com/media/HZQtE5cXsAAX_ah?format=png&name=large",
+    "slack_ts": "1797222605.185879"
+  }
+]
