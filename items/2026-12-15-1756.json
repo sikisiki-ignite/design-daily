@@ -1,0 +1,124 @@
+[
+  {
+    "id": "th_Dg9GeDEnfOk",
+    "source": "Threads",
+    "url": "https://www.threads.com/@applefiles__/post/Dg9GeDEnfOk",
+    "author": "@applefiles__",
+    "category": "UI",
+    "name": "applefiles__",
+    "avatar": "https://raw.githubusercontent.com/sikisiki-ignite/design-daily/main/assets/avatars/applefiles__.jpg",
+    "title": "iOS 27.3에서 바뀐 화면 비교 — 대기 모드·주소창·캘린더",
+    "summary": [
+      "버전 전후 화면을 나란히 놓은 비교 이미지 — 시스템 UI가 어떤 방향으로 다듬어지는지 한눈에 보인다",
+      "대기 모드 시계는 더 밝은 색 면과 굵은 숫자로 바뀌었고, 주소창은 탭하면 여러 줄로 펼쳐져 전체 주소를 보여준다"
+    ],
+    "apply": "긴 텍스트 입력창에 '탭하면 펼쳐 전체 보기' 패턴을 적용해보기",
+    "tags": [
+      "iOS",
+      "system UI",
+      "comparison"
+    ],
+    "image": "https://raw.githubusercontent.com/sikisiki-ignite/design-daily/main/assets/images/th_Dg9GeDEnfOk.jpg",
+    "slack_ts": "1797326533.026709"
+  },
+  {
+    "id": "th_Dg9Y3K6Dg7a",
+    "source": "Threads",
+    "url": "https://www.threads.com/@wuraoladesigns_/post/Dg9Y3K6Dg7a",
+    "author": "@wuraoladesigns_",
+    "category": "UI",
+    "name": "wuraoladesigns_",
+    "avatar": "https://raw.githubusercontent.com/sikisiki-ignite/design-daily/main/assets/avatars/wuraoladesigns_.jpg",
+    "title": "월별로 나무가 변하는 눈금 슬라이더 인터랙션",
+    "summary": [
+      "눈금 슬라이더를 움직이면 1~12월에 따라 나무 모습이 바뀌는 작은 인터랙션 — 시간 흐름을 숫자 대신 이미지 변화로 보여준다",
+      "이전 작업의 슬라이더를 재사용 컴포넌트로 떼어 다시 쓴 것. 링크에서 직접 움직여 볼 수 있다"
+    ],
+    "apply": "기간 선택 UI에 숫자 대신 상태 이미지가 바뀌는 미리보기를 붙여보기",
+    "tags": [
+      "slider",
+      "interaction",
+      "component"
+    ],
+    "image": "https://raw.githubusercontent.com/sikisiki-ignite/design-daily/main/assets/images/th_Dg9Y3K6Dg7a.jpg",
+    "links": [
+      {
+        "title": "tree-year 데모",
+        "url": "https://tree-year.vercel.app/",
+        "note": "직접 조작 가능"
+      }
+    ],
+    "slack_ts": "1797326535.356839"
+  },
+  {
+    "id": "2132607485080903734",
+    "source": "X",
+    "url": "https://x.com/barskysworld/status/2132607485080903734",
+    "author": "@barskysworld",
+    "category": "AI",
+    "name": "Michael Barsky",
+    "avatar": "https://pbs.twimg.com/profile_images/2100601954866991104/JJE1X1a6_x96.jpg",
+    "title": "에이전트용 간격 규칙 — 눈금 대신 '질문 6개'",
+    "summary": [
+      "스케일만 주면 에이전트는 모든 값을 골고루 쓴다 — 그래서 '같은 정보의 두 부분이면 2, 라벨 관계면 4, 형제면 8…' 순서로 묻는 규칙으로 바꿨다",
+      "비교해 보니 규칙 없이는 화면당 애매한 값이 10번쯤 나왔고, 블라인드 비교로 카드 여백도 24→16으로 고쳤다고"
+    ],
+    "apply": "간격 토큰을 '관계 질문' 순서로 정의해 AI 규칙에 넣기",
+    "tags": [
+      "spacing",
+      "designsystem",
+      "agent"
+    ],
+    "image": "https://pbs.twimg.com/media/HZiEFmGXEAAAri6?format=png&name=medium",
+    "slack_ts": "1797326537.621439"
+  },
+  {
+    "id": "2132279838635651550",
+    "source": "X",
+    "url": "https://x.com/enhanced_jp/status/2132279838635651550",
+    "author": "@enhanced_jp",
+    "category": "AI",
+    "name": "hiromi maeo",
+    "avatar": "https://pbs.twimg.com/profile_images/1961620104682287104/KkvKPBYp_x96.jpg",
+    "title": "디자인 시스템 110개 컴포넌트 리뉴얼을 Claude Code로 — 운영 후 교정",
+    "summary": [
+      "옛·새 모양을 설정 하나로 전환하게 했는데, AI가 옛 모양의 '토큰에 없는 값'까지 토큰으로 맞춰 비활성 배경·호버 색이 달라졌다",
+      "결국 CSS를 두 벌로 나눠 옛 값을 보존. 작성자: AI가 추측한 곳뿐 아니라 '규칙대로 정리한 곳'도 점검해야 한다"
+    ],
+    "apply": "AI로 기존 화면을 고칠 때 '토큰 밖 값'이 바뀐 곳 확인하기",
+    "tags": [
+      "designsystem",
+      "migration",
+      "claudecode"
+    ],
+    "links": [
+      {
+        "title": "freee 개발자 블로그 원문 (일본어)",
+        "url": "https://developers.freee.co.jp/entry/design-system-claude-code-skills"
+      }
+    ],
+    "slack_ts": "1797326539.912719"
+  },
+  {
+    "id": "2132623423729713299",
+    "source": "X",
+    "url": "https://x.com/heydarylll/status/2132623423729713299",
+    "author": "@heydarylll",
+    "category": "AI",
+    "name": "Daryl Patigas",
+    "avatar": "https://pbs.twimg.com/profile_images/2115430734617825280/SRnYZOUK_x96.jpg",
+    "title": "채팅 대신 Figma 캔버스에 코드 블록을 늘어놓고 탐색하기",
+    "summary": [
+      "대화는 한 번에 아이디어 하나만 보여 답답하다며, Figma 위에 코드 블록 10개를 나란히 두고 복제·변형하며 비교하는 방식",
+      "영상에서 우주 배경 효과의 변형들이 각각 조절 패널과 함께 놓여 있다. 고른 안의 스펙·프로토타입만 Claude Code에 넘긴다"
+    ],
+    "apply": "탐색 단계는 캔버스에 변형을 나란히, 구현은 고른 안만 에이전트에게",
+    "tags": [
+      "figma",
+      "exploration",
+      "workflow"
+    ],
+    "image": "https://pbs.twimg.com/amplify_video_thumb/2132622378387611648/img/3HaajiuptOWhpon1.jpg",
+    "slack_ts": "1797326542.181349"
+  }
+]
