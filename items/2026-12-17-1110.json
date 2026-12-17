@@ -1,0 +1,125 @@
+[
+  {
+    "id": "2133186143474909685",
+    "source": "X",
+    "url": "https://x.com/mnowakdesign/status/2133186143474909685",
+    "author": "@mnowakdesign",
+    "category": "UI",
+    "name": "Michael Nowak",
+    "avatar": "https://pbs.twimg.com/profile_images/1683566232493076480/ixhQvDLC_x96.jpg",
+    "title": "구독 결제 화면의 요금 카드·버튼 디테일",
+    "summary": [
+      "연간 요금을 '주당 $0.96'으로 쪼개 크게 보여주고, 실제 결제액은 아래 회색 줄로 — 할인율 배지는 카드 테두리 위에 걸쳐 놓았다",
+      "선택된 카드는 파란 테두리·안쪽 빛, 시작 버튼은 두꺼운 네온 테두리로 화면에서 가장 강하게. 하단에 무료 기간 후 결제 금액을 명시"
+    ],
+    "apply": "결제 화면에 '체감 단가 크게 + 실제 금액 명시' 두 줄 구성을 적용해보기",
+    "tags": [
+      "paywall",
+      "pricing",
+      "mobile"
+    ],
+    "image": "https://pbs.twimg.com/media/HZqZfCabkAE1LwI?format=jpg&name=900x900",
+    "slack_ts": "1797487004.492869"
+  },
+  {
+    "id": "th_DhB73z3pcbC",
+    "source": "Threads",
+    "url": "https://www.threads.com/@marcelodesignxh/post/DhB73z3pcbC",
+    "author": "@marcelodesignxh",
+    "category": "UI",
+    "name": "marcelodesignxh",
+    "avatar": "https://raw.githubusercontent.com/sikisiki-ignite/design-daily/main/assets/avatars/marcelodesignxh.jpg",
+    "title": "양옆으로 휘어진 복도처럼 펼쳐지는 갤러리 인터랙션",
+    "summary": [
+      "작품 카드를 원근이 있는 휘어진 벽에 걸어, 스크롤하면 복도를 걷듯 지나가게 만든 갤러리 화면",
+      "가운데로 갈수록 작아지고 가장자리 카드는 크게 기울어져 깊이감이 생긴다. 네 모서리에 작은 메뉴 라벨만 두고 나머지는 비웠다"
+    ],
+    "apply": "포트폴리오·컬렉션 목록에 원근 배치를 써서 '공간을 걷는' 탐색을 시도",
+    "tags": [
+      "gallery",
+      "interaction",
+      "3D"
+    ],
+    "image": "https://raw.githubusercontent.com/sikisiki-ignite/design-daily/main/assets/images/th_DhB73z3pcbC.jpg",
+    "slack_ts": "1797487006.812179"
+  },
+  {
+    "id": "2133178055954972892",
+    "source": "X",
+    "url": "https://x.com/chalaska/status/2133178055954972892",
+    "author": "@chalaska",
+    "category": "AI",
+    "name": "Chris Halaska",
+    "avatar": "https://pbs.twimg.com/profile_images/2109311352808546304/jcYj-m9w_x96.jpg",
+    "title": "\"깔끔하게 만들어줘\"를 디자이너의 브리프로 바꿔 주는 스킬",
+    "summary": [
+      "디자이너처럼 지시하지 못하는 개발자를 위해, 막연한 요청을 '누구를 위한 화면인지, 무엇이 중요한지, 무엇을 뺄지'로 풀어 주는 스킬",
+      "비교: 스킬 없이는 차트 6개가 고르게 깔린 대시보드, 쓰면 '주의가 필요한 계정' 목록이 중심이 된다. 판단 이유도 설명해 준다"
+    ],
+    "apply": "AI 요청 템플릿에 '대상·핵심·뺄 것' 세 칸 넣기",
+    "tags": [
+      "brief",
+      "skill",
+      "dashboard"
+    ],
+    "image": "https://pbs.twimg.com/media/HZqSIuBbcAEaicu?format=jpg&name=medium",
+    "links": [
+      {
+        "title": "Design articulation 스킬 (Claude 아티팩트)",
+        "url": "https://claude.ai/artifact/XEczHnMv1JyFka3rrAw8M7"
+      }
+    ],
+    "slack_ts": "1797487008.969529"
+  },
+  {
+    "id": "2133244776971698626",
+    "source": "X",
+    "url": "https://x.com/LexnLin/status/2133244776971698626",
+    "author": "@LexnLin",
+    "category": "AI",
+    "name": "Leon Lin",
+    "avatar": "https://pbs.twimg.com/profile_images/2030215945751248896/UIEzJ9Vq_x96.jpg",
+    "title": "에이전트로 코드 기반 모션 영상을 만드는 스킬 (Cinetic v3)",
+    "summary": [
+      "브리프나 프롬프트를 주면 코딩 에이전트가 코드로 된 짧은 영상을 만들어 주는 모션 디자인 스킬 — 소개 영상 자체를 이 스킬로 만들었다",
+      "영상 속 장면들(입자 파도, 지구, 초대장 등)이 각각 예제로 공개돼 있어 하나를 골라 고쳐 쓸 수 있다"
+    ],
+    "apply": "제품 소개·기능 출시용 짧은 모션을 예제 하나에서 출발해 만들어보기",
+    "tags": [
+      "motion",
+      "skill",
+      "video"
+    ],
+    "image": "https://pbs.twimg.com/amplify_video_thumb/2133242544754434049/img/BakorF8s0NUmbweg.jpg",
+    "links": [
+      {
+        "title": "Cinetic (GitHub)",
+        "url": "https://github.com/Leonxlnx/cinetic",
+        "note": "npx skills add Leonxlnx/cinetic --skill cinetic-studio"
+      }
+    ],
+    "slack_ts": "1797487011.125759"
+  },
+  {
+    "id": "2133283033239396511",
+    "source": "X",
+    "url": "https://x.com/figma/status/2133283033239396511",
+    "author": "@figma",
+    "category": "AI",
+    "name": "Figma",
+    "avatar": "https://pbs.twimg.com/profile_images/2068849889753333760/YE3KJq___x96.jpg",
+    "title": "Figma 라이브러리에 '가이드라인' 추가 — 에이전트·MCP로 편집",
+    "summary": [
+      "디자인 시스템의 사용 규칙(가이드라인)을 라이브러리 관리 화면 안에서 보고 고칠 수 있게 됐다는 Figma 공식 소식",
+      "Figma 에이전트에게 수정을 시키거나 MCP로 추가·편집·삭제할 수 있어, 규칙 문서를 AI가 읽는 형태로 컴포넌트 옆에 두게 된다"
+    ],
+    "apply": "흩어진 디자인 시스템 사용 규칙을 라이브러리 가이드라인으로 옮겨보기",
+    "tags": [
+      "figma",
+      "designsystem",
+      "guidelines"
+    ],
+    "image": "https://pbs.twimg.com/amplify_video_thumb/2133282601247064064/img/7zxuyNTnNFKqpbvG.jpg",
+    "slack_ts": "1797487012.964339"
+  }
+]
