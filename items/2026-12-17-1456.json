@@ -1,0 +1,24 @@
+[
+  {
+    "id": "2133170297021055260",
+    "source": "X",
+    "url": "https://x.com/Deslinz_/status/2133170297021055260",
+    "author": "@Deslinz_",
+    "category": "UI",
+    "name": "Harsh",
+    "avatar": "https://pbs.twimg.com/profile_images/1928886951161245700/RgPVNFsi_x96.jpg",
+    "title": "시험 일정 카드를 밀면 캘린더에 담기는 '리퀴드' 스와이프",
+    "summary": [
+      "학생용 앱에서 다가오는 시험 카드를 옆으로 밀면 캘린더 추가 버튼으로 녹아드는 인터랙션 — 버튼을 따로 찾지 않고 밀기 한 번으로 끝낸다",
+      "이전 글에선 목록을 끝까지 보려 하면 헤더가 녹듯이 사라지는 동작도 보여준다. 수업별 남은 결석 가능 횟수는 퍼센트 칩으로"
+    ],
+    "apply": "자주 하는 '일정에 추가' 같은 동작을 카드 스와이프 하나로 줄여보기",
+    "tags": [
+      "swipe",
+      "interaction",
+      "mobile"
+    ],
+    "image": "https://pbs.twimg.com/amplify_video_thumb/2133140532658663424/img/v4nKka2AB9-_K6YZ.jpg",
+    "slack_ts": "1797498034.587569"
+  }
+]
