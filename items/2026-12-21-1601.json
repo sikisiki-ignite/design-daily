@@ -1,0 +1,128 @@
+[
+  {
+    "id": "2134552519028380153",
+    "source": "X",
+    "url": "https://x.com/heyyashd/status/2134552519028380153",
+    "author": "@heyyashd",
+    "category": "UI",
+    "name": "Yash",
+    "avatar": "https://pbs.twimg.com/profile_images/2134372924920590336/5ELhtBXx_x96.png",
+    "title": "카드로 고르고 바로 '패스'로 미리 보는 활동 선택 화면",
+    "summary": [
+      "활동을 카드로 고르면 바코드가 붙은 '활동 패스' 미리보기로 바뀌어, 결과가 어떻게 보일지 바로 확인하는 흐름",
+      "카드마다 굵은 일러스트·등고선 무늬로 구분하고 미리보기는 뒤집어 볼 수 있다. 실제 쓸 수 있는 가벼운 SVG 애니메이션이라고"
+    ],
+    "apply": "선택 단계 끝에 '결과물 미리보기' 화면 넣어보기",
+    "tags": [
+      "onboarding",
+      "cards",
+      "motion"
+    ],
+    "image": "https://pbs.twimg.com/media/HZ90MnxboAEJE2Z.jpg",
+    "slack_ts": "1797837923.096739"
+  },
+  {
+    "id": "2134693862266540055",
+    "source": "X",
+    "url": "https://x.com/0xaditin/status/2134693862266540055",
+    "author": "@0xaditin",
+    "category": "UI",
+    "name": "Adi",
+    "avatar": "https://pbs.twimg.com/profile_images/2104895351673266176/kBkv_86Z_x96.jpg",
+    "title": "2027 앱 디자인 트렌드 모음 — 늘린 서체, 아이팟 감성 등",
+    "summary": [
+      "트렌드마다 대표 색 코드·서체·앱 화면 예시를 한 장에 묶은 레퍼런스 — 세로로 늘린 굵은 서체, 커버플로·광택의 아이팟 감성 등",
+      "각 트렌드 아래에 그 느낌을 내는 실제 앱 이름도 붙어 있다. 모음을 올린 플랫폼에서 해당 스타일을 재현하는 스킬도 함께 공개"
+    ],
+    "apply": "시안 무드 정할 때 트렌드 카드의 색·서체 조합부터 대입",
+    "tags": [
+      "trends",
+      "typography",
+      "reference"
+    ],
+    "image": "https://pbs.twimg.com/media/HZ_0TtlaoAAGm1P?format=jpg&name=900x900",
+    "links": [
+      {
+        "title": "Design trends for 2027 (모음)",
+        "url": "https://appllama.io/u/adi/design-trends-for-2027"
+      }
+    ],
+    "slack_ts": "1797837925.282779"
+  },
+  {
+    "id": "2134002970367000783",
+    "source": "X",
+    "url": "https://x.com/TheRealAdamG/status/2134002970367000783",
+    "author": "@TheRealAdamG",
+    "category": "AI",
+    "name": "Adam.GPT",
+    "avatar": "https://pbs.twimg.com/profile_images/2123949189868486656/PFU-WQ0u_x96.jpg",
+    "title": "ChatGPT가 답마다 맞춤 UI를 그리는 방식 (OpenAI 제작기)",
+    "summary": [
+      "모델이 기본 컴포넌트를 조합해 답마다 UI를 만든다. 원칙: '속성 없이도 보기 좋은 컴포넌트' — 스트리밍 중 한 번에 그려야 해서 기본값이 스타일을 책임진다",
+      "날씨 카드 두 개가 두 도시 비교 화면으로 바뀐 예시, 스트리밍 중에도 슬라이더 상태 유지"
+    ],
+    "apply": "AI가 조합할 컴포넌트의 기본값부터 점검",
+    "tags": [
+      "generativeUI",
+      "components",
+      "AI"
+    ],
+    "links": [
+      {
+        "title": "How we built Intelligent UI (OpenAI)",
+        "url": "https://openai.com/index/how-we-built-intelligent-ui/"
+      }
+    ],
+    "slack_ts": "1797837927.422849"
+  },
+  {
+    "id": "2134670869678948489",
+    "source": "X",
+    "url": "https://x.com/batukrskl/status/2134670869678948489",
+    "author": "@batukrskl",
+    "category": "AI",
+    "name": "Batuhan",
+    "avatar": "https://pbs.twimg.com/profile_images/2134654150172463105/ZUZEQya-_x96.png",
+    "title": "에이전트가 UI 문구를 콘텐츠 디자이너처럼 쓰게 하는 스킬",
+    "summary": [
+      "'정말 하시겠어요?', 'Invalid input' 같은 개발자 말투 문구를 겨냥 — 버튼은 동사+대상, 에러는 원인·해결, 삭제 확인은 지워지는 것 명시",
+      "영상 속 삭제 확인창이 예시: 지워지는 페이지·댓글 수를 적고 버튼도 '프로젝트 삭제'. 문구 린터 포함"
+    ],
+    "apply": "'확인/취소' 버튼과 에러 문구를 이 기준으로 점검",
+    "tags": [
+      "UXwriting",
+      "skill",
+      "microcopy"
+    ],
+    "image": "https://pbs.twimg.com/amplify_video_thumb/2134670716054220800/img/b4WfUTG8LYWhm-_o.jpg",
+    "links": [
+      {
+        "title": "/ux-writing 스킬",
+        "url": "https://www.itsbatu.com/skills/ux-writing/"
+      }
+    ],
+    "slack_ts": "1797837929.592339"
+  },
+  {
+    "id": "th_DhIrnQaEUx0",
+    "source": "Threads",
+    "url": "https://www.threads.com/@wooyou_company/post/DhIrnQaEUx0",
+    "author": "@wooyou_company",
+    "category": "AI",
+    "name": "wooyou_company",
+    "avatar": "https://raw.githubusercontent.com/sikisiki-ignite/design-daily/main/assets/avatars/wooyou_company.jpg",
+    "title": "디자이너가 Claude로 실무를 시작하는 순서 (한국어 답글)",
+    "summary": [
+      "'클로드로 실무하려면 뭐부터?'에 단 답글 — ① 프로젝트에 브랜드 가이드·색·폰트·톤 넣기 ② Figma MCP 연결해 시안 읽게 하기 ③ 목업은 캔버스에서 다듬기",
+      "Figma MCP로 시안을 읽으려면 Dev/Full 좌석이 필요하다는 조건까지 짚었다"
+    ],
+    "apply": "팀 Claude 프로젝트에 브랜드 가이드 문서부터 올리기",
+    "tags": [
+      "claude",
+      "figmaMCP",
+      "한국어"
+    ],
+    "slack_ts": "1797837931.709659"
+  }
+]
