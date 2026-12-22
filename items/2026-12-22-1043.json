@@ -1,0 +1,124 @@
+[
+  {
+    "id": "2135043169087820055",
+    "source": "X",
+    "url": "https://x.com/raul_dronca/status/2135043169087820055",
+    "author": "@raul_dronca",
+    "category": "UI",
+    "name": "Raul",
+    "avatar": "https://pbs.twimg.com/profile_images/1988509236691640320/8K6xbvXz_x96.jpg",
+    "title": "한 앱의 인터랙션만 모은 아카이브 — 원본과 재현작을 함께",
+    "summary": [
+      "인터랙션 완성도로 유명한 지갑 앱의 동작 108개를 모아, 원본 클립과 다른 사람들의 재현작을 나란히 보게 한 레퍼런스 사이트",
+      "'처리 중' 버튼 상태 하나까지 개별 카드로 쪼개 조회수·좋아요와 함께 정리돼 있다. 서체·사운드·텍스트 모션 출처도 답글에 밝혔다"
+    ],
+    "apply": "인터랙션 레퍼런스는 화면 단위가 아닌 '동작 하나' 단위로 모아 보기",
+    "tags": [
+      "interaction",
+      "reference",
+      "archive"
+    ],
+    "image": "https://pbs.twimg.com/amplify_video_thumb/2135040135699800064/img/bFNPkMFGm0Q9YXMV.jpg",
+    "links": [
+      {
+        "title": "Family Archive",
+        "url": "https://familyui.com/",
+        "note": "인터랙션 원본·재현작 아카이브"
+      }
+    ],
+    "slack_ts": "1797905430.832969"
+  },
+  {
+    "id": "2135010419861287417",
+    "source": "X",
+    "url": "https://x.com/varunsplaygrnd/status/2135010419861287417",
+    "author": "@varunsplaygrnd",
+    "category": "UI",
+    "name": "Varun",
+    "avatar": "https://pbs.twimg.com/profile_images/2131417959671255040/RvQcoCi7_x96.jpg",
+    "title": "방문 기록을 꾸밀 수 있는 '우표'로 남기는 리뷰 화면",
+    "summary": [
+      "식당 방문 후기를 남기면 그 방문이 사진 우표로 만들어지고, 우표를 직접 꾸밀 수 있게 한 기록 앱 화면 — 데이터 입력을 수집하는 재미로 바꾼 사례",
+      "상세에선 우표가 사진 모서리에 붙고, 아래에 내 점수와 다른 사람들 점수 분포, '다시 기록하기' 버튼이 이어진다"
+    ],
+    "apply": "기록·리뷰 기능에 '모아 보는 보상물'을 붙여 다시 쓰고 싶게 만들기",
+    "tags": [
+      "delight",
+      "mobile",
+      "review"
+    ],
+    "image": "https://pbs.twimg.com/amplify_video_thumb/2135009239668043776/img/ho_y6IRYofbR3T9i.jpg",
+    "slack_ts": "1797905433.032799"
+  },
+  {
+    "id": "2134963979588178211",
+    "source": "X",
+    "url": "https://x.com/Kubai087/status/2134963979588178211",
+    "author": "@Kubai087",
+    "category": "UI",
+    "name": "枯白 Kubai",
+    "avatar": "https://pbs.twimg.com/profile_images/2036148968900665346/DblPsR4p_x96.jpg",
+    "title": "UI 인터랙션 효과음 모음 사이트",
+    "summary": [
+      "버튼 클릭·토글·알림 같은 UI 동작용 효과음을 바로 들어보고 고를 수 있는 사이트",
+      "작성자는 자기 아이콘·디자인 도구에도 직접 생성한 클릭음을 붙였다고"
+    ],
+    "apply": "핵심 완료 동작 하나에만 효과음을 붙여 반응 비교해보기",
+    "tags": [
+      "sound",
+      "microinteraction",
+      "resource"
+    ],
+    "links": [
+      {
+        "title": "UI sounds (cuedesign)",
+        "url": "https://sounds.cuedesign.space/",
+        "note": "UI 효과음 모음"
+      }
+    ],
+    "slack_ts": "1797905434.833809"
+  },
+  {
+    "id": "th_DhIZDRjiHL_",
+    "source": "Threads",
+    "url": "https://www.threads.com/@leadgenman/post/DhIZDRjiHL_",
+    "author": "@leadgenman",
+    "category": "AI",
+    "name": "leadgenman",
+    "avatar": "https://raw.githubusercontent.com/sikisiki-ignite/design-daily/main/assets/avatars/leadgenman.jpg",
+    "title": "Claude Code로 만든 '1년이 한 화면에' 목표 플래너",
+    "summary": [
+      "365일을 한 화면에 펼치고 올해 목표에 가까워지는 일만 한 색으로 표시 — 실제 성과를 기록할 때만 올라가는 로켓으로 진척을 보여준다",
+      "질문 4개에 답하면 브라우저에서 열리는 파일 하나를 만들어 주는 프롬프트도 공유"
+    ],
+    "apply": "진척 표시를 숫자 대신 '실제 성과 때만 움직이는' 상징 하나로 표현해보기",
+    "tags": [
+      "claudecode",
+      "planner",
+      "dataviz"
+    ],
+    "image": "https://raw.githubusercontent.com/sikisiki-ignite/design-daily/main/assets/images/th_DhIZDRjiHL_.jpg",
+    "slack_ts": "1797905437.130539"
+  },
+  {
+    "id": "2135136050175525178",
+    "source": "X",
+    "url": "https://x.com/marckohlbrugge/status/2135136050175525178",
+    "author": "@marckohlbrugge",
+    "category": "AI",
+    "name": "Marc Köhlbrugge",
+    "avatar": "https://pbs.twimg.com/profile_images/1857124042433572864/iMivVaYP_x96.jpg",
+    "title": "\"이 앱이 디자인상을 받았다면?\"으로 방향을 뽑는 프롬프트",
+    "summary": [
+      "현재 앱을 '초기 버전'이라 두고, 나중에 뛰어난 디자이너들이 다시 디자인해 애플 디자인 어워드를 받았다고 가정한 뒤 그 방향을 제안하게 하는 프롬프트",
+      "'찾아보지 말 것'을 붙여 기존 사례 베끼기를 막는다. 작성자도 효과는 검증 안 했다고 밝혔다"
+    ],
+    "apply": "리디자인 초기 탐색에 '수상작이 됐다면' 가정으로 방향 3개를 뽑아보기",
+    "tags": [
+      "prompt",
+      "redesign",
+      "exploration"
+    ],
+    "slack_ts": "1797905439.364509"
+  }
+]
