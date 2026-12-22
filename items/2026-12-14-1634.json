@@ -1,0 +1,126 @@
+[
+  {
+    "id": "2132123140725838136",
+    "source": "X",
+    "url": "https://x.com/UISufian0/status/2132123140725838136",
+    "author": "@UISufian0",
+    "category": "UI",
+    "name": "UI Sufian",
+    "avatar": "https://pbs.twimg.com/profile_images/2132049813030289408/dGbdUYmJ_x96.jpg",
+    "title": "운동 사진 위에 반투명 카드를 얹은 피트니스 대시보드",
+    "summary": [
+      "어두운 데이터 대시보드에 흐릿한 인물 사진을 배경으로 깔아 분위기를 만든 시안 — 숫자 카드가 많아도 딱딱해 보이지 않는 방법",
+      "카드는 반투명 어두운 판에 주황색 하나로만 강조하고, 막대·점 격자·반원 게이지처럼 차트 모양을 카드마다 다르게 썼다. 상단엔 'Just ask me anything' AI 입력창이 있다"
+    ],
+    "apply": "수치 카드가 많은 화면에서 강조색을 하나로 줄이고 차트 모양으로 카드를 구분해보기",
+    "tags": [
+      "dashboard",
+      "dark-ui",
+      "data-viz"
+    ],
+    "image": "https://pbs.twimg.com/amplify_video_thumb/2132122969753391107/img/qs0R25Q1LJ8WooHl.jpg",
+    "slack_ts": "1797929288.900109"
+  },
+  {
+    "id": "2132357601107329321",
+    "source": "X",
+    "url": "https://x.com/kail_designs/status/2132357601107329321",
+    "author": "@kail_designs",
+    "category": "UI",
+    "name": "Kailash",
+    "avatar": "https://pbs.twimg.com/profile_images/1781741994093805568/gi6iTUbP_x96.jpg",
+    "title": "디자이너용 리소스 사이트 15곳 목록 (2편)",
+    "summary": [
+      "그라디언트·아이콘·폰트·모션 툴을 섞은 북마크 목록 — 이미 아는 툴도 많아서, 덜 알려진 레퍼런스 사이트 위주로 골라 아래에 붙였다",
+      "1편(인용글)엔 화면 레퍼런스 사이트가 더 많다. 이전에 소개한 60fps.design도 목록에 있다"
+    ],
+    "apply": "컴포넌트 이름이 헷갈릴 때 Component Gallery에서 다른 디자인 시스템의 명칭·용례부터 확인",
+    "tags": [
+      "resources",
+      "reference",
+      "bookmarks"
+    ],
+    "image": "https://pbs.twimg.com/amplify_video_thumb/2132357341442138112/img/MIiwk0AXNFishy7E.jpg",
+    "links": [
+      {
+        "title": "The Component Gallery",
+        "url": "https://component.gallery",
+        "note": "여러 디자인 시스템의 같은 컴포넌트를 모아 비교"
+      },
+      {
+        "title": "Refs",
+        "url": "https://refs.video",
+        "note": "제품 출시 영상 사례를 장면 단위로 정리"
+      },
+      {
+        "title": "Isocons",
+        "url": "https://isocons.app",
+        "note": "무료 아이소메트릭 SVG 아이콘"
+      },
+      {
+        "title": "Gradient Lab",
+        "url": "https://backgrounds.supply/gradient-lab",
+        "note": "그라디언트 배경 생성기"
+      }
+    ],
+    "slack_ts": "1797929291.101829"
+  },
+  {
+    "id": "2132100705351831746",
+    "source": "X",
+    "url": "https://x.com/dhanushdotcodes/status/2132100705351831746",
+    "author": "@dhanushdotcodes",
+    "category": "AI",
+    "name": "Dhanush Draksharapu",
+    "avatar": "https://pbs.twimg.com/profile_images/2115147735909502976/Woof3kbr_x96.jpg",
+    "title": "같은 랜딩 페이지를 AI로 세 번 만들며 바꾼 것",
+    "summary": [
+      "개발자가 AI에 한 줄 지시 → 스킬+참고 스크린샷 → UI 라이브러리 순으로 같은 페이지를 다시 만든 비교 기록 — 단계마다 결과 영상이 붙어 있다",
+      "가장 큰 변화는 2단계, 말 대신 마음에 드는 화면 캡처를 넘긴 때였다고 한다. 다음엔 색·폰트를 정한 DESIGN.md를 먼저 쓰겠다는 회고가 디자이너에게 유용하다"
+    ],
+    "apply": "AI에 화면을 맡기기 전에 팔레트·폰트·참고 캡처를 담은 디자인 기준 문서부터 건네기",
+    "tags": [
+      "ai-ui",
+      "references",
+      "experiment"
+    ],
+    "image": "https://pbs.twimg.com/media/HZadyn2aAAEroy-?format=jpg&name=medium",
+    "links": [
+      {
+        "title": "UI Skills",
+        "url": "https://ui-skills.com",
+        "note": "글에서 쓴 UI 스킬 모음"
+      }
+    ],
+    "slack_ts": "1797929293.308169"
+  },
+  {
+    "id": "th_Dg6iZqUlPcm",
+    "source": "Threads",
+    "url": "https://www.threads.com/@faizintifada/post/Dg6iZqUlPcm",
+    "author": "@faizintifada",
+    "category": "AI",
+    "name": "faizintifada",
+    "avatar": "https://raw.githubusercontent.com/sikisiki-ignite/design-daily/main/assets/avatars/faizintifada.jpg",
+    "title": "AI에게 UX 검토를 시키고 고칠 것만 고르기",
+    "summary": [
+      "UX 원칙 스킬을 붙여 AI에게 화면 검토를 시키되, 지적마다 수정 전·후 시안까지 만들게 한 뒤 무엇을 고칠지는 디자이너가 고르는 방식",
+      "첨부 화면에서 검토 결과가 캔버스 위에 항목별 전·후 카드로 나란히 놓여 있어, 문장 목록보다 판단이 빠르다"
+    ],
+    "apply": "AI 사용성 검토를 받을 때 '지적 + 전·후 시안' 형식으로 요청해 고를 항목만 반영",
+    "tags": [
+      "ux-review",
+      "skills",
+      "workflow"
+    ],
+    "image": "https://raw.githubusercontent.com/sikisiki-ignite/design-daily/main/assets/images/th_Dg6iZqUlPcm.jpg",
+    "links": [
+      {
+        "title": "userinterface-wiki 스킬",
+        "url": "https://www.skills.sh/raphaelsalaja/userinterface-wiki/userinterface-wiki",
+        "note": "UI·UX 원칙 모음 스킬"
+      }
+    ],
+    "slack_ts": "1797929295.682629"
+  }
+]
