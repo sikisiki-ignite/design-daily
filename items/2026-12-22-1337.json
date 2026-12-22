@@ -1,0 +1,81 @@
+[
+  {
+    "id": "th_DhKR0k1krks",
+    "source": "Threads",
+    "url": "https://www.threads.com/@uxdesign_today/post/DhKR0k1krks",
+    "author": "@uxdesign_today",
+    "category": "UI",
+    "name": "uxdesign_today",
+    "avatar": "https://raw.githubusercontent.com/sikisiki-ignite/design-daily/main/assets/avatars/uxdesign_today.jpg",
+    "title": "토스 디자인 10년 변천사 — '원래 디자인을 잘하지 않았다' 발표",
+    "summary": [
+      "디자인 총괄 발표 요약 — 간편 송금의 단순함 → 디자인 시스템·전용 폰트·UX 라이팅 → 실험 결과를 공통 지식으로 → 자체 리서치·AI 도구",
+      "충성 사용자에게 물으니 '디자인이 된 줄 모르겠다'는 답이 많았다는 대목과 '아직 잘한다고 하기 어렵다'는 결론이 인상적"
+    ],
+    "apply": "'실험 결과를 공통 지식으로 쌓는' 장치가 있는지 점검",
+    "tags": [
+      "designorg",
+      "designsystem",
+      "한국어"
+    ],
+    "image": "https://raw.githubusercontent.com/sikisiki-ignite/design-daily/main/assets/images/th_DhKR0k1krks.jpg",
+    "links": [
+      {
+        "title": "발표 영상 (YouTube)",
+        "url": "https://www.youtube.com/watch?v=ZwWtk-l1tC8",
+        "note": "토스는 원래 디자인을 잘하지 않았다"
+      }
+    ],
+    "slack_ts": "1797918058.542349"
+  },
+  {
+    "id": "2135163907094544794",
+    "source": "X",
+    "url": "https://x.com/barskysworld/status/2135163907094544794",
+    "author": "@barskysworld",
+    "category": "AI",
+    "name": "Michael Barsky",
+    "avatar": "https://pbs.twimg.com/profile_images/2100601954866991104/JJE1X1a6_x96.jpg",
+    "title": "AI에게 내 디자인 취향을 기억시키는 3단 구성 (긴 글)",
+    "summary": [
+      "새 대화마다 취향을 다시 설명하는 문제의 해법 — ① 내 취향 폴더(공용) ② 프로젝트별 노트 ③ 코드·대화를 안 본 별도 Claude가 스크린샷만 보고 크리틱",
+      "좋아하는 작업을 주제별 폴더로 모아 취향을 글로 뽑는 데서 시작. 같은 프롬프트 10개의 전후 비교도 있다"
+    ],
+    "apply": "좋아하는 레퍼런스를 주제별로 모아 '취향 문서' 한 장 만들기",
+    "tags": [
+      "taste",
+      "context",
+      "critique"
+    ],
+    "image": "https://pbs.twimg.com/amplify_video_thumb/2133809210445991937/img/FKXsYAEvs7pCjgpd.jpg",
+    "slack_ts": "1797918060.404679"
+  },
+  {
+    "id": "2135108607297356175",
+    "source": "X",
+    "url": "https://x.com/smmd999a/status/2135108607297356175",
+    "author": "@smmd999a",
+    "category": "AI",
+    "name": "sarmad",
+    "avatar": "https://pbs.twimg.com/profile_images/2103995602480615424/vNf4IMl0_x96.png",
+    "title": "'리디자인해줘' 한 마디로 돌린 제품 디자인 규칙 스킬 전후 비교",
+    "summary": [
+      "같은 서비스 화면을 '이 제품을 리디자인해줘' 한 문장으로 다시 만들게 한 전후 비교 — 빈 표 위주 화면이 서재형 카드·목록 화면으로 바뀌었다",
+      "다른 서비스 리디자인 결과도 이어서 공개. 스킬을 상시 규칙으로 설치해 UI 작업 때마다 쓰게 하라고 안내"
+    ],
+    "apply": "같은 화면을 규칙 유무로 한 번씩 돌려 우리 규칙 파일의 효과를 비교해보기",
+    "tags": [
+      "redesign",
+      "skill",
+      "beforeafter"
+    ],
+    "image": "https://pbs.twimg.com/media/HaFtuaiWEAAekVB?format=jpg&name=small",
+    "links": [
+      {
+        "title": "product-design-rules (GitHub)",
+        "url": "https://github.com/smmd999/product-design-rules"
+      }
+    ],
+    "slack_ts": "1797918062.597449"
+  }
+]
