@@ -1,0 +1,131 @@
+[
+  {
+    "id": "2135139432772641096",
+    "source": "X",
+    "url": "https://x.com/batukrskl/status/2135139432772641096",
+    "author": "@batukrskl",
+    "category": "UI",
+    "name": "Batuhan",
+    "avatar": "https://pbs.twimg.com/profile_images/2135846669648273408/xudVD8ry_x96.jpg",
+    "title": "카드 테두리를 그림자에 녹이는 0.5px 반투명 선",
+    "summary": [
+      "카드 테두리를 불투명 회색으로 그리면 그림자 위에 선이 따로 떠 보인다 — 바깥쪽 반투명 선으로 바꿔 배경색이 비치게 하는 디테일",
+      "영상은 카드 모서리를 확대해 그림자를 껐다 켜며 테두리를 비교한다. 링크 문서의 기본값은 밝은 화면 검정 10%, 어두운 화면 흰색 10%"
+    ],
+    "apply": "카드·팝오버의 회색 테두리를 바깥쪽 10% 반투명 선으로 바꿔 그림자와 함께 비교해보기",
+    "tags": [
+      "border",
+      "shadow",
+      "detail"
+    ],
+    "image": "https://pbs.twimg.com/amplify_video_thumb/2135138984388956160/img/m1hcjUdqmsdL5vno.jpg",
+    "links": [
+      {
+        "title": "blended-strokes",
+        "url": "https://www.itsbatu.com/skills/blended-strokes/",
+        "note": "기본값 표와 CSS·Tailwind·Figma 적용 규칙"
+      }
+    ],
+    "slack_ts": "1798168300.334979"
+  },
+  {
+    "id": "2135837263661781406",
+    "source": "X",
+    "url": "https://x.com/NoahUXUI/status/2135837263661781406",
+    "author": "@NoahUXUI",
+    "category": "UI",
+    "name": "Noah Hadley",
+    "avatar": "https://pbs.twimg.com/profile_images/2064212096599089152/ZPQ7pY27_x96.jpg",
+    "title": "여러 AI 에이전트를 팀원처럼 배치하는 작업 화면",
+    "summary": [
+      "누가 무슨 일을 하는지 헷갈리는 문제를 역할과 색으로 푼 화면 — 디자이너·개발자·작가마다 고유색 구슬을 주고 대화창에도 같은 색을 이어 쓴다",
+      "영상에서 왼쪽 목록의 역할을 끌어다 놓으면 격자에 대화창이 생긴다. '다크 모드로' 지시가 세 창에 함께 들어가고 오른쪽 앱 미리보기가 어둡게 바뀐다"
+    ],
+    "apply": "동시에 여러 작업이 도는 화면에서 담당자별 색을 목록·창·상태 표시까지 일관되게 쓰기",
+    "tags": [
+      "ai-app",
+      "workspace",
+      "multi-agent"
+    ],
+    "image": "https://pbs.twimg.com/amplify_video_thumb/2135833323113168896/img/nCDVqawzyisxg7ew.jpg",
+    "slack_ts": "1798168302.536129"
+  },
+  {
+    "id": "2135834032713904452",
+    "source": "X",
+    "url": "https://x.com/semantic_mess/status/2135834032713904452",
+    "author": "@semantic_mess",
+    "category": "AI",
+    "name": "Pablo",
+    "avatar": "https://pbs.twimg.com/profile_images/2011812246687567874/l1Fe6Jg1_x96.jpg",
+    "title": "AI가 화면을 만드는 시대의 디자인 시스템: 모든 것을 '표면'으로",
+    "summary": [
+      "토큰을 늘리는 대신 화면을 네 가지 표면(페이지·안쪽·카드·떠 있는 것)으로 묶고, 테두리·글자 대비·호버·그림자는 규칙으로 계산하게 한 창업 초기 디자이너의 글",
+      "AI가 기존 코드의 엇갈린 예시를 따라 하던 문제에서 출발했다. 그래서 '컴포넌트와 역할부터 고른다'는 규칙을 스킬로도 만들었다"
+    ],
+    "apply": "회색 토큰마다 '카드 배경'인지 '호버 색'인지 용도를 적어보고, 겹치는 것부터 역할 이름으로 나누기",
+    "tags": [
+      "design-system",
+      "tokens",
+      "surface"
+    ],
+    "image": "https://pbs.twimg.com/media/HaP7dYCbMAARLYR?format=jpg&name=medium",
+    "slack_ts": "1798168304.702719"
+  },
+  {
+    "id": "2135900425283092673",
+    "source": "X",
+    "url": "https://x.com/kgsi/status/2135900425283092673",
+    "author": "@kgsi",
+    "category": "AI",
+    "name": "こぎそ / Kogiso",
+    "avatar": "https://pbs.twimg.com/profile_images/2106765574747623424/YKS7OaPc_x96.jpg",
+    "title": "디자이너의 판단을 스킬로 옮겨 기획자가 초안을 만들게 한 사례",
+    "summary": [
+      "가장 효과가 컸던 건 화면 생성이 아니라 '빠진 경우' 점검 목록 — 0건·1건·여러 건, 미설정, 글자 넘침처럼 디자이너가 머릿속으로 하던 확인을 적어둔 것",
+      "빈 화면 대신 비슷한 기존 화면을 복제해 고치게 하자 초안 완성도가 올랐다. 시간 단축은 수치로 재지 못했다고 밝힌다"
+    ],
+    "apply": "내가 시안을 볼 때 늘 확인하는 예외 상황을 목록으로 적어 AI 검토 지시에 넣기",
+    "tags": [
+      "skills",
+      "figma",
+      "process"
+    ],
+    "links": [
+      {
+        "title": "원문 글 (Qiita)",
+        "url": "https://qiita.com/yoshio-nakayama/items/7c91e113ec8876378f57",
+        "note": "일본어, 현업 디자이너가 직접 쓴 후기"
+      }
+    ],
+    "slack_ts": "1798168306.499949"
+  },
+  {
+    "id": "2135441238375489556",
+    "source": "X",
+    "url": "https://x.com/gwevans6/status/2135441238375489556",
+    "author": "@gwevans6",
+    "category": "AI",
+    "name": "grant",
+    "avatar": "https://pbs.twimg.com/profile_images/2122855634408505345/oETOyeSN_x96.jpg",
+    "title": "AI가 만든 UI에서 반복해서 고치게 되는 것들",
+    "summary": [
+      "본인의 AI 작업 기록에서 자주 고친 지시를 뽑아 글·요소 줄이기·배치·동작·일관성으로 나눈 점검표 — 취향보다 바로 확인할 수 있는 규칙이 많다",
+      "색 있는 왼쪽 테두리, 겹친 모달, 불필요한 보조 문구가 대표적이다. 비슷한 규칙을 예시 화면으로 보여주는 영상도 함께 붙였다"
+    ],
+    "apply": "AI 시안을 받으면 보조 문구·배지·테두리부터 지워보고, 없어도 되는 것은 규칙으로 남기기",
+    "tags": [
+      "checklist",
+      "ai-ui",
+      "review"
+    ],
+    "links": [
+      {
+        "title": "예시 화면으로 보는 규칙 10가지 (영상)",
+        "url": "https://x.com/yulmu_coffee/status/2136066910429364588",
+        "note": "gokhan 제작 영상을 공유한 글"
+      }
+    ],
+    "slack_ts": "1798168308.655419"
+  }
+]
