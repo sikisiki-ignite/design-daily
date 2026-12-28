@@ -1,0 +1,138 @@
+[
+  {
+    "id": "2136748667906486754",
+    "source": "X",
+    "url": "https://x.com/DesignGuru01/status/2136748667906486754",
+    "author": "@DesignGuru01",
+    "category": "UI",
+    "name": "Naty",
+    "avatar": "https://pbs.twimg.com/profile_images/2135501604946051072/koDWEK-u_x96.jpg",
+    "title": "캐릭터 하나로 묶은 집중 앱 위젯 애니메이션",
+    "summary": [
+      "일시정지 기호를 닮은 초록 캐릭터가 앱 화면·위젯·워치에 모두 등장해, 조각난 위젯들이 한 제품으로 보이게 한 작업",
+      "타이머가 줄면 달리는 사람이 결승선에 가까워지고, 멈추면 캐릭터도 눈을 감는다. 회색이던 메달은 신기록을 세우면 금색으로 바뀐다"
+    ],
+    "apply": "진행률 막대 옆에 '멈춤·진행·완료'를 표정이나 장면으로 보여주는 요소 하나 더해보기",
+    "tags": [
+      "widget",
+      "micro-interaction",
+      "mascot"
+    ],
+    "image": "https://pbs.twimg.com/amplify_video_thumb/2136748197011746817/img/3Uyw6TzwUtVwXW61.jpg",
+    "slack_ts": "1798421800.198629"
+  },
+  {
+    "id": "2136868968858296670",
+    "source": "X",
+    "url": "https://x.com/dhruvtwt_/status/2136868968858296670",
+    "author": "@dhruvtwt_",
+    "category": "UI",
+    "name": "Dhruv",
+    "avatar": "https://pbs.twimg.com/profile_images/2061383930922803200/djUhafPA_x96.jpg",
+    "title": "화면의 한 부분만 모아둔 디자인 갤러리 5곳",
+    "summary": [
+      "종합 갤러리와 달리 내비게이션, 앱스토어 스크린샷처럼 한 가지만 모은 곳들이라 만들 화면이 정해졌을 때 비교하기 좋다"
+    ],
+    "apply": "내비게이션을 고칠 때 Navbar Gallery에서 메뉴가 열린 상태를 유형별로 비교해보기",
+    "tags": [
+      "reference",
+      "gallery",
+      "inspiration"
+    ],
+    "image": "https://pbs.twimg.com/media/Haeu_2NaEAA9XIi?format=jpg&name=900x900",
+    "links": [
+      {
+        "title": "before.click",
+        "url": "https://before.click",
+        "note": "앱스토어 스크린샷 디자인"
+      },
+      {
+        "title": "Navbar Gallery",
+        "url": "https://navbar.gallery",
+        "note": "실제 사이트 내비게이션, 데스크톱·모바일"
+      },
+      {
+        "title": "Details",
+        "url": "https://details.so",
+        "note": "히어로·푸터·페이지 전환 등 웹 디테일"
+      },
+      {
+        "title": "Pretty DMG",
+        "url": "https://prettydmg.com",
+        "note": "맥 앱 설치 창 디자인"
+      },
+      {
+        "title": "Logosystem",
+        "url": "https://logosystem.co",
+        "note": "로고·움직이는 로고"
+      }
+    ],
+    "slack_ts": "1798421802.455009"
+  },
+  {
+    "id": "2136887219574939948",
+    "source": "X",
+    "url": "https://x.com/isaacdsign/status/2136887219574939948",
+    "author": "@isaacdsign",
+    "category": "AI",
+    "name": "Isaac",
+    "avatar": "https://pbs.twimg.com/profile_images/1958298589853052929/fFuaK0QV_x96.jpg",
+    "title": "AI에게 정확히 시키기 위한 디자인 용어 50개",
+    "summary": [
+      "'더 모던하게' 대신 쓸 수 있는 이름을 레이아웃·컴포넌트·상태·모션 등으로 나눈 용어집 — 용어마다 바로 복사할 요청 문장이 붙어 있다",
+      "맨 끝의 한 장 요약만 저장해도 쓸모 있다. 이름을 모를 땐 화면을 캡처해 '이 패턴을 뭐라고 부르나'부터 물어보라는 팁이 특히 실용적이다"
+    ],
+    "apply": "AI에 요청할 때 레이아웃 → 컴포넌트 → 외형 → 상태 → 모션 순으로 용어를 넣어 쓰기",
+    "tags": [
+      "prompt",
+      "vocabulary",
+      "ui-pattern"
+    ],
+    "image": "https://pbs.twimg.com/media/HadryFuWEAAbfVN?format=jpg&name=medium",
+    "slack_ts": "1798421804.712719"
+  },
+  {
+    "id": "2137198832261775371",
+    "source": "X",
+    "url": "https://x.com/k_bachanek/status/2137198832261775371",
+    "author": "@k_bachanek",
+    "category": "AI",
+    "name": "Kamil Bachanek",
+    "avatar": "https://pbs.twimg.com/profile_images/1866814267892088832/U2b_ifsR_x96.jpg",
+    "title": "AI로 만든 뒤 다시 Figma로 돌아가는 디자이너의 작업 과정",
+    "summary": [
+      "코드로 빨리 만들수록 불필요한 기능도 쉽게 붙는다는 반성에서 나온 순서 — 동작하는 버전의 화면을 Figma에 나란히 펼쳐 겹치는 질문과 단계를 덜어낸다",
+      "조사 단계에선 두 AI 모델에 같은 과제를 주고 결과를 비교한 뒤 실제 제품으로 확인한다. 시각 방향은 여전히 직접 잡는다"
+    ],
+    "apply": "AI로 만든 흐름의 화면을 한 줄로 펼쳐놓고, 이미 받은 정보를 다시 묻는 단계부터 지우기",
+    "tags": [
+      "process",
+      "figma",
+      "prototype"
+    ],
+    "image": "https://pbs.twimg.com/media/HajUQT7WQAAaIFk?format=jpg&name=medium",
+    "slack_ts": "1798421806.955709"
+  },
+  {
+    "id": "2137024831640186931",
+    "source": "X",
+    "url": "https://x.com/nowgeun/status/2137024831640186931",
+    "author": "@nowgeun",
+    "category": "AI",
+    "name": "NG (엔지)",
+    "avatar": "https://pbs.twimg.com/profile_images/2128854114411159552/XmwdgRlT_x96.jpg",
+    "title": "AI가 마음대로 정한 디자인 결정을 목록으로 받기",
+    "summary": [
+      "결과물이 뻔해지는 지점은 내가 말하지 않아 AI가 대신 정한 부분 — 그 결정과 다른 선택지를 함께 적게 해서 고칠 곳을 찾는 프롬프트 (@trq212의 글을 인용)",
+      "작성자는 강아지 사진 한 장을 만들며 시험했는데, 짧은 요청에도 AI가 정한 항목이 화면 가득 나왔다"
+    ],
+    "apply": "시안을 요청할 때 '내가 말하지 않은 디자인 결정과 다른 선택지를 끝에 적어줘'를 덧붙이기",
+    "tags": [
+      "prompt",
+      "anti-slop",
+      "review"
+    ],
+    "image": "https://pbs.twimg.com/media/Hag8a_racAAEgvG?format=jpg&name=900x900",
+    "slack_ts": "1798421809.186529"
+  }
+]
