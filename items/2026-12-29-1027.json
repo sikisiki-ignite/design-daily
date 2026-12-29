@@ -1,0 +1,118 @@
+[
+  {
+    "id": "2137549134261543290",
+    "source": "X",
+    "url": "https://x.com/moguzbulbul/status/2137549134261543290",
+    "author": "@moguzbulbul",
+    "category": "UI",
+    "name": "Oğuz B",
+    "avatar": "https://pbs.twimg.com/profile_images/1929561134765391873/DXxQb7RJ_x96.jpg",
+    "title": "설정 슬라이더를 메시지로 보내 대신 맞춰주는 인터랙션",
+    "summary": [
+      "'글자 크기 설정을 못 찾겠어'라는 엄마의 문자에, 설명 대신 조절 막대 자체를 답장으로 보내는 콘셉트",
+      "설정 화면의 막대를 끌어 알림 위에 놓으면 파란 말풍선으로 바뀐다. 상대가 움직이는 동안 손잡이에 'Mom'이 표시되고, 끝나면 '135%로 설정함'이 남는다"
+    ],
+    "apply": "도움말로 길 안내를 하는 기능 중, 조작 요소를 그 자리에 바로 보여줄 수 있는 것 찾아보기",
+    "tags": [
+      "interaction",
+      "settings",
+      "messaging"
+    ],
+    "image": "https://pbs.twimg.com/amplify_video_thumb/2137467736955445248/img/tT_va1BQDWUUNjQw.jpg",
+    "slack_ts": "1798508202.066599"
+  },
+  {
+    "id": "2137398136381510097",
+    "source": "X",
+    "url": "https://x.com/iamnitinr/status/2137398136381510097",
+    "author": "@iamnitinr",
+    "category": "UI",
+    "name": "Nitin Ranganath",
+    "avatar": "https://pbs.twimg.com/profile_images/1683163821874229248/XdhlptYz_x96.jpg",
+    "title": "결제일을 한 줄의 실로 꿴 구독 관리 앱",
+    "summary": [
+      "유행하는 인터랙션을 따라 하는 대신 '동전과 실'이라는 비유 하나로 달력·추가·상세 화면을 모두 묶은 구독 관리 앱",
+      "달력의 결제일마다 서비스 로고 동전이 실에 꿰여 있다. 상세 화면은 브랜드 색 반원에 다음 결제까지의 위치를, 아래엔 지금까지 낸 달을 채운 점으로 보여준다"
+    ],
+    "apply": "목록·달력·상세가 따로 노는 기능에서 세 화면을 잇는 시각 비유를 하나 정해보기",
+    "tags": [
+      "mobile",
+      "subscription",
+      "metaphor"
+    ],
+    "image": "https://pbs.twimg.com/amplify_video_thumb/2137347562411888641/img/VELptuL44JkhHyET.jpg",
+    "slack_ts": "1798508204.338219"
+  },
+  {
+    "id": "2137207374595150322",
+    "source": "X",
+    "url": "https://x.com/SatelliteDes/status/2137207374595150322",
+    "author": "@SatelliteDes",
+    "category": "UI",
+    "name": "Robert",
+    "avatar": "https://pbs.twimg.com/profile_images/1981275174528847872/7I1oDNe2_x96.jpg",
+    "title": "기온 대신 입을 옷을 보여주는 날씨 앱 콘셉트",
+    "summary": [
+      "숫자를 해석하는 일을 앱이 대신해, 날씨를 '오늘 뭐 입지'라는 답으로 바꾼 콘셉트",
+      "점으로 그린 우비·패딩이 화면 가운데를 채우고 기온은 작게 물러난다. 비 그래프엔 '입을 시각·벗을 시각'이 표시되고, 일정마다 맞는 옷이 붙으며 잠금 화면 알림으로도 이어진다"
+    ],
+    "apply": "수치를 크게 보여주는 화면에서, 사용자가 그 수치로 내리는 결정을 제목 자리에 올려보기",
+    "tags": [
+      "weather",
+      "concept",
+      "data-viz"
+    ],
+    "image": "https://pbs.twimg.com/amplify_video_thumb/2137207213382852608/img/liHySv-PzXEGNnT-.jpg",
+    "slack_ts": "1798508206.521749"
+  },
+  {
+    "id": "2137333080105062580",
+    "source": "X",
+    "url": "https://x.com/kgsi/status/2137333080105062580",
+    "author": "@kgsi",
+    "category": "AI",
+    "name": "こぎそ / Kogiso",
+    "avatar": "https://pbs.twimg.com/profile_images/2106765574747623424/YKS7OaPc_x96.jpg",
+    "title": "디자인 시스템, Figma부터 vs HTML 시안부터 만들어 본 비교",
+    "summary": [
+      "정지 화면으로 검토하면 빠진 기능을 늦게 발견한다 — 두 번째엔 눌러볼 수 있는 HTML 시안으로 먼저 합의하고 Figma는 마지막에 만들었다",
+      "공짜는 아니다. 합의한 시안을 Figma로 다시 옮기는 수고가 따로 든다. 방향이 이미 정해졌으면 Figma부터, 관련자가 많으면 시안부터가 맞는다는 정리가 균형 있다"
+    ],
+    "apply": "AI에 화면을 맡길 때 '기존 화면의 기능은 모두 유지'처럼 지킬 조건을 첫 줄에 적기",
+    "tags": [
+      "design-system",
+      "figma-mcp",
+      "prototype"
+    ],
+    "links": [
+      {
+        "title": "원문 글 (Qiita)",
+        "url": "https://qiita.com/beng_okuya/items/401bbb51e637c052bdb0",
+        "note": "일본어, 엔지니어 겸 UI/UX 디자이너의 후기"
+      }
+    ],
+    "slack_ts": "1798508208.355039"
+  },
+  {
+    "id": "2137367695490167167",
+    "source": "X",
+    "url": "https://x.com/https_memi/status/2137367695490167167",
+    "author": "@https_memi",
+    "category": "AI",
+    "name": "c:/users/memi",
+    "avatar": "https://pbs.twimg.com/profile_images/1837715820538941441/dUpOdeZc_x96.jpg",
+    "title": "나를 닮은 이미지 모음에서 시작한 AI 포트폴리오 디자인",
+    "summary": [
+      "AI에 스타일을 말로 설명하지 않고 취향 이미지로 무드보드부터 만든 덕에, 흔한 AI 화면과 다른 개성이 나온 사례",
+      "픽셀 글꼴과 분홍·하늘색으로 옛 컴퓨터 바탕화면을 흉내 냈다. 경력과 소개가 폴더 창으로 열리고, PC와 모바일 화면을 캔버스에 나란히 두고 다듬는다"
+    ],
+    "apply": "AI 시안을 요청하기 전에 분위기 이미지를 먼저 모아, 말 대신 그 묶음을 기준으로 건네기",
+    "tags": [
+      "moodboard",
+      "portfolio",
+      "claude"
+    ],
+    "image": "https://pbs.twimg.com/amplify_video_thumb/2137367180287041537/img/eaGRc14nds3wll4t.jpg",
+    "slack_ts": "1798508210.713239"
+  }
+]
