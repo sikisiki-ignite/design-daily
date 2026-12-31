@@ -1,0 +1,67 @@
+[
+  {
+    "id": "th_DhgoRTnjHHA",
+    "source": "Threads",
+    "url": "https://www.threads.com/@andriy.viy/post/DhgoRTnjHHA",
+    "author": "@andriy.viy",
+    "category": "UI",
+    "name": "andriy.viy",
+    "avatar": "https://raw.githubusercontent.com/sikisiki-ignite/design-daily/main/assets/avatars/andriy.viy.jpg",
+    "title": "노트에 같은 화면을 반복해 그리고 하룻밤 묵히는 디자인 과정",
+    "summary": [
+      "'멋진 UI 만들어줘' 한 줄 대신, 노트 스케치 → 노트북 목업 → 자고 나서 다시 보기를 반복한다는 1인 개발자 — AI 결과물과 다르게 보이는 이유가 과정에 있다는 얘기",
+      "사진에 모눈 노트의 화면 스케치와, 화면 위 흐름별 목업이 나란히 놓여 있다"
+    ],
+    "apply": "AI에 넘기기 전 핵심 화면 2~3개는 손스케치로 먼저 구조를 잡아보기",
+    "tags": [
+      "sketch",
+      "process",
+      "mobile"
+    ],
+    "image": "https://raw.githubusercontent.com/sikisiki-ignite/design-daily/main/assets/images/th_DhgoRTnjHHA.jpg",
+    "slack_ts": "1798698913.779809"
+  },
+  {
+    "id": "th_DhU4pPFCrQm",
+    "source": "Threads",
+    "url": "https://www.threads.com/@nono_ai_archive/post/DhU4pPFCrQm",
+    "author": "@nono_ai_archive",
+    "category": "AI",
+    "name": "nono_ai_archive",
+    "avatar": "https://raw.githubusercontent.com/sikisiki-ignite/design-daily/main/assets/avatars/nono_ai_archive.jpg",
+    "title": "\"이름 속 한 글자를 제품 모양으로\" — AI 로고 아이디어 프롬프트",
+    "summary": [
+      "가상 브랜드 이름과 서체만 주고 글자 하나를 제품 형태로 바꾸게 해, 네거티브 스페이스 로고 초안을 뽑는 방법 (한국어)",
+      "예시: 병 모양 글자, 빵 모양 한글 등. 작도·키라인을 맞춰 달라거나 SVG로 받을 수 있고, 로고만 얻고 나머지는 직접 손봤다고"
+    ],
+    "apply": "아이디어가 막힐 때 '글자 하나를 사물로' 지시로 로고 초안 뽑기",
+    "tags": [
+      "logo",
+      "prompt",
+      "한국어"
+    ],
+    "image": "https://raw.githubusercontent.com/sikisiki-ignite/design-daily/main/assets/images/th_DhU4pPFCrQm.jpg",
+    "slack_ts": "1798698916.091039"
+  },
+  {
+    "id": "2137583104109989909",
+    "source": "X",
+    "url": "https://x.com/handotdev/status/2137583104109989909",
+    "author": "@handotdev",
+    "category": "AI",
+    "name": "Han Wang",
+    "avatar": "https://pbs.twimg.com/profile_images/2131464791718035456/BfFocqrD_x96.jpg",
+    "title": "공들인 제품이 몇 시간 만에 복제되는 시대의 '만듦새'에 대한 고민",
+    "summary": [
+      "고객 인터뷰와 버린 시안 여섯 개 끝에 찾은 결과가 남에게는 몇 시간짜리 출발점이 된다는 씁쓸함 — 만듦새가 중요하다고 믿지만 보상은 줄었다는 관찰",
+      "모두가 같은 모델에 '잘 만들어줘'를 묻고 디자인 스킬을 얹는 흐름에 대한 문제 제기"
+    ],
+    "apply": "결과물 대신 '왜 이렇게 결정했는지' 과정 기록을 팀 자산으로 남기기",
+    "tags": [
+      "craft",
+      "opinion",
+      "product"
+    ],
+    "slack_ts": "1798698918.248629"
+  }
+]
